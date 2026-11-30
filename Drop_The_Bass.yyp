@@ -71,6 +71,7 @@
     {"id":{"name":"obj_dialogue","path":"objects/obj_dialogue/obj_dialogue.yy",},},
     {"id":{"name":"obj_dialogueQueued","path":"objects/obj_dialogueQueued/obj_dialogueQueued.yy",},},
     {"id":{"name":"obj_enterShop","path":"objects/obj_enterShop/obj_enterShop.yy",},},
+    {"id":{"name":"obj_fishCatch","path":"objects/obj_fishCatch/obj_fishCatch.yy",},},
     {"id":{"name":"obj_fishCraft","path":"objects/obj_fishCraft/obj_fishCraft.yy",},},
     {"id":{"name":"obj_fishRod","path":"objects/obj_fishRod/obj_fishRod.yy",},},
     {"id":{"name":"obj_game","path":"objects/obj_game/obj_game.yy",},},

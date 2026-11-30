@@ -1,3 +1,3 @@
 
-room_goto(Rhythm_Room);
+room_goto(_room);
 instance_destroy();
