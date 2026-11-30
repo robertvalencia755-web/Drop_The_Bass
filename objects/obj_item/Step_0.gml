@@ -32,6 +32,16 @@ if (copy && mouse_check_button_released(mb_left)){
 		}
 	}
 	
+	if(instance_exists(obj_slot)){
+		if(place_meeting(x,y,obj_slot) && num > 0){
+			_ins = instance_place(x,y,obj_slot)
+			with(_ins){
+				fish = other.name;
+				sprite_index = other.sprite_index;
+			}
+		}
+	}
+	
 	
 	
 	instance_destroy();

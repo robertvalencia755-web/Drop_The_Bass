@@ -88,3 +88,5 @@ function changeAutoStop(){
 		autoStop = !autoStop;
 		return autoStop;
 }
+
+setRecipeData();

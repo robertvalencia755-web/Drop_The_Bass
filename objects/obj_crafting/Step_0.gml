@@ -1,0 +1,19 @@
+if(keyboard_check_pressed(ord("P"))){
+	show_debug_log(true);
+	for(i = 0; i < 9; i++){
+		show_debug_message(table[i].fish)
+	}
+	show_debug_message(obj_inventory.equipment.ownedRods[0].name)
+}
+
+if(keyboard_check_pressed(vk_enter)){
+	for(i = 0; i < 6; i++){
+		for(j = 0; j < 9; j++){
+			if(table[j].fish == global.recipes[i].recipe[j]) crafted = true;
+			else crafted = false;
+		}
+		if(crafted){
+			obj_inventory.addToEquipment("ROD", global.recipes[i].reward);
+		}
+	}
+}

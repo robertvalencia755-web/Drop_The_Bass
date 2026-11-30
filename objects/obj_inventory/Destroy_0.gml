@@ -12,3 +12,5 @@ with (obj_item) {
 		instance_destroy();
 	}
 }
+
+if(instance_exists(obj_crafting)) with(obj_crafting) instance_destroy();

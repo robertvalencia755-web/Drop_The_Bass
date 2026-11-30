@@ -6,6 +6,7 @@ currentRod = equipment.currentRod;
 currentBait = equipment.currentBait;
 currentRodSlot = noone;
 currentBaitSlot = noone
+craftingOn = false
 
 
 // FISH ITEMS
@@ -186,16 +187,19 @@ function spawnButtons(){
 	var coords = [
 		[1654, 983],
 		[1803, 983],
-		[1803, 97]
+		[1803, 97],
+		[136, 981]
 	];
 	
 	var _switchInst = instance_create_layer(coords[0][0], coords[0][1], layer, obj_autoStopSwitch, {depth: depth - 10});
 	var _quitInst = instance_create_layer(coords[1][0], coords[1][1], layer, obj_quit_button, {depth: depth - 10});
-	var _closeInst = instance_create_layer(coords[2][0], coords[2][1], layer, obj_closeButton, {depth: depth - 10})
+	var _closeInst = instance_create_layer(coords[2][0], coords[2][1], layer, obj_closeButton, {depth: depth - 10});
+	var _nextInst = instance_create_layer(coords[3][0], coords[3][1], layer, obj_next, {depth: depth - 10});
 	
 	array_push(spawnedItems, _switchInst);
 	array_push(spawnedItems, _quitInst);
 	array_push(spawnedItems, _closeInst);
+	array_push(spawnedItems, _nextInst);
 }
 
 
@@ -242,6 +246,20 @@ function equipBait(newBaitData){
 			currentBaitSlot.image_yscale = 192 / 128;
 		}
 	}
+}
+//added this here, just makes sense? 
+function addToEquipment(type,item){
+	var _equipArray;
+	if (type == "ROD"){
+		_equipArray = equipment.ownedRods;
+	} else if (type == "BAIT"){
+		_equipArray = equipment.ownedBaits;
+	}
+	
+	if (array_contains(_equipArray, item)) return false;
+	array_push(_equipArray, item);
+	return true;
+	
 }
 
 spawnFishItems();

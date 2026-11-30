@@ -95,6 +95,8 @@ inventory = {
 	swordfish: 0,
 	whale: 0
 }
+//if player has the recipe change the number to a one
+recipe = [0,0,0,0,0,0];
 
 //Update all data
 updateFishRodData(equipment.currentRod);

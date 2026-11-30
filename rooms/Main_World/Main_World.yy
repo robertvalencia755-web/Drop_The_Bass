@@ -113,7 +113,6 @@
     {"name":"inst_27765EF6","path":"rooms/Main_World/Main_World.yy",},
     {"name":"inst_4D5E6728","path":"rooms/Main_World/Main_World.yy",},
     {"name":"inst_36AD90AA","path":"rooms/Main_World/Main_World.yy",},
-    {"name":"inst_659C4431","path":"rooms/Main_World/Main_World.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -249,9 +248,7 @@
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_25CC65F4","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_25CC65F4","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_sunburnt12","path":"sprites/spr_sunburnt12/spr_sunburnt12.yy",},"x":844.0,"y":782.0,},
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_5E31F5B0","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_5E31F5B0","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_playerMouth","path":"sprites/spr_playerMouth/spr_playerMouth.yy",},"x":1326.0,"y":940.0,},
       ],"depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"decor","properties":[],"resourceType":"GMRAssetLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
-    {"$GMRInstanceLayer":"","%Name":"Interactives","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
-        {"$GMRInstance":"v4","%Name":"inst_659C4431","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_659C4431","objectId":{"name":"obj_craftTable","path":"objects/obj_craftTable/obj_craftTable.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1312.0,"y":800.0,},
-      ],"layers":[],"name":"Interactives","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
+    {"$GMRInstanceLayer":"","%Name":"Interactives","depth":300,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[],"layers":[],"name":"Interactives","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"CollisionsTileLayer","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"CollisionsTileLayer","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":57,"SerialiseWidth":75,"TileCompressedData":[
           -3681,0,-3,5,-5,0,-5,5,-6,0,-2,5,-23,0,-6,5,-5,0,-3,5,-6,0,-5,5,-525,0,
         ],"TileDataFormat":1,},"tilesetId":{"name":"tile_testTileset","path":"tilesets/tile_testTileset/tile_testTileset.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
