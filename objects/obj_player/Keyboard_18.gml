@@ -12,3 +12,7 @@ if(keyboard_check_pressed(ord("O"))){
 if(keyboard_check_pressed(ord("H"))){
 	equipment.currentBait = global.fishingBait1;
 }
+
+if(keyboard_check_pressed(ord("K"))){
+	addInventory(global.anchovy,10);
+}
