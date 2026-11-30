@@ -27,7 +27,7 @@ switch (playerState){
 			playerState = PlayerState.Rhythm;
 			
 			//Activate the transition animation and upload necessary data to DataBus
-			obj_Data_Bus.playerUploadToBus(song, mapDiff, equipment.currentBait.catchMultiplier, inventory);
+			obj_Data_Bus.playerUploadToBus(song, mapDiff, equipment.currentBait, inventory);
 			instance_create_depth(x, y, -9999, obj_transition, { _room: Rhythm_Room});
 		}
 		

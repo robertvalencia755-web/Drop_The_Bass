@@ -133,6 +133,7 @@
     {"id":{"name":"spr_coralCaster","path":"sprites/spr_coralCaster/spr_coralCaster.yy",},},
     {"id":{"name":"spr_craftingTable","path":"sprites/spr_craftingTable/spr_craftingTable.yy",},},
     {"id":{"name":"spr_dialogue","path":"sprites/spr_dialogue/spr_dialogue.yy",},},
+    {"id":{"name":"spr_failure","path":"sprites/spr_failure/spr_failure.yy",},},
     {"id":{"name":"spr_fishrods","path":"sprites/spr_fishrods/spr_fishrods.yy",},},
     {"id":{"name":"spr_giveUp","path":"sprites/spr_giveUp/spr_giveUp.yy",},},
     {"id":{"name":"spr_goldfish","path":"sprites/spr_goldfish/spr_goldfish.yy",},},

@@ -37,10 +37,10 @@ function reset(){
 	resetInventory();
 }
 
-function playerUploadToBus(song, mapDiff, multiplier, inventory){
+function playerUploadToBus(song, mapDiff, bait, inventory){
 	self.song = song;
 	self.mapDiff = mapDiff
-	self.multiplier = multiplier;
+	if (bait != undefined) self.multiplier = bait.catchMultiplier;
 	self.inventory = inventory;
 }
 
