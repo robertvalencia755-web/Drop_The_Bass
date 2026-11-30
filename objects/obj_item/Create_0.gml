@@ -25,6 +25,7 @@ enum Item {
 copy = false;
 num = undefined;
 offset = 81;
+original = noone;
 
 function itemDefine(){
 	switch(item) {

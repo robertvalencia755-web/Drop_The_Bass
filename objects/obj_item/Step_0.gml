@@ -8,6 +8,7 @@ if (!copy && !isEquipped && mouse_check_button_pressed(mb_left) && position_meet
 		copy = true;
 		num = undefined;
 		depth -= 10;
+		original = other.id;
 	}
 	
 }
@@ -38,9 +39,11 @@ if (copy && mouse_check_button_released(mb_left)){
 			with(_ins){
 				fish = other.name;
 				sprite_index = other.sprite_index;
+				original = other.original;
 			}
 		}
-		
+		original.num -= 1;
+		updateSprite();
 	}
 	
 	
