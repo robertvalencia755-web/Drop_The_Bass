@@ -109,6 +109,7 @@
     {"id":{"name":"fishing_logic","path":"scripts/fishing_logic/fishing_logic.yy",},},
     {"id":{"name":"Global_Variables","path":"scripts/Global_Variables/Global_Variables.yy",},},
     {"id":{"name":"newTextBox","path":"scripts/newTextBox/newTextBox.yy",},},
+    {"id":{"name":"recipe_data","path":"scripts/recipe_data/recipe_data.yy",},},
     {"id":{"name":"rod_data","path":"scripts/rod_data/rod_data.yy",},},
     {"id":{"name":"scr_movement","path":"scripts/scr_movement/scr_movement.yy",},},
     {"id":{"name":"stringWrap","path":"scripts/stringWrap/stringWrap.yy",},},

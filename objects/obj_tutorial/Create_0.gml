@@ -1,8 +1,17 @@
+display_set_gui_size(1920, 1080);
+
 fishCatch = { caught: 0, requirement: 2 };
 tutorialRequirements = { npcRequirement: false, fishRequirement: false, craftRequirement: false };
 tutorialComplete = false;
 npcInstance = instance_find(obj_npc, 0);
 _obj_player = instance_find(obj_player, 0);
+
+// Tutorial Goals list for GUI display
+requirementsList = [
+	{ key: "npcRequirement", text: "Talk to Fish Stick" },
+	{ key: "craftRequirement", text: "Craft your gear" },
+	{ key: "fishRequirement", text: "Catch 2 Fish" }
+];
 
 //FISH CATCH REQUIREMENT FUNCTIONS
 function fishCatchAdd(){
@@ -10,7 +19,7 @@ function fishCatchAdd(){
 }
 function fishCatchCheck(){
 	if (!tutorialRequirements.fishRequirement){
-		if (fishCatch.caught == fishCatch.requirement){
+		if (fishCatch.caught >= fishCatch.requirement){
 			requirementComplete("fishRequirement");
 		}
 	}
@@ -28,10 +37,13 @@ function npcCheck(){
 //CRAFTING REQUIREMENT FUNCTIONS
 function craftCheck(){
 	if (!tutorialRequirements.craftRequirement){
-		var _rodCheck = _obj_player.equipment.currentRod != undefined;
-		var _baitCheck = _obj_player.equipment.currentBait != undefined;
-		if (_rodCheck && _baitCheck){
-			requirementComplete("craftRequirement");
+		if (_obj_player == noone) _obj_player = instance_find(obj_player, 0);
+		if (instance_exists(_obj_player)){
+			var _rodCheck = _obj_player.equipment.currentRod != undefined;
+			var _baitCheck = _obj_player.equipment.currentBait != undefined;
+			if (_rodCheck && _baitCheck){
+				requirementComplete("craftRequirement");
+			}
 		}
 	}
 }

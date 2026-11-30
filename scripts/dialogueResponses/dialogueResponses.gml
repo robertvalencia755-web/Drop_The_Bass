@@ -24,7 +24,8 @@ function dialogueResponses(){
 		
 		//THIS MAY CHANGE BASED ON HOW CRAFTING IS IMPLEMENTED
 		case 7: newTextBox("Use 'ESCAPE' to open your inventory and access your crafting menu.");
-		case 8: newTextBox("Then use your mouse to drag items from your inventory to the table in the order the recipe requires \n Come back to me when you crafted your rod");
+		case 8: newTextBox("Then use your mouse to drag items from your inventory to the table. \n Make sure to put them in the order the recipe requires");
+				newTextBox("Come back to me when you crafted your rod");
 							with (obj_npc){
 								instance_create_layer(x, y, layer, obj_npc, { text: ["use the arrow keys to navigate the response menu",["9:Where am I?","14:How do I fish?"]]});
 								instance_destroy();
@@ -43,12 +44,11 @@ function dialogueResponses(){
 							["13:How do I meet this Great Whale?"]); break;
 		case 13: newTextBox("He doesnt just show himself to anyone. \n You must prove yourself and become a pro-fisher of Fish World", 
 							["14:How do I do that?"]); break
-		case 14: newTextBox("Well first you need to get some gear. Use the materials I gave you to craft a fishing rod and bait first", 
+		case 14: newTextBox("Well first you need to get some gear. \n Use the materials I gave you to craft a fishing rod and bait first", 
 							["0:Got it", "7:How do I do that again?"]);  break;
 		
 		
 		//TUTORIAL NPC DIALOGE AFTER CRAFTING A FISHING ROD ======================================================
-		
 		//["now that you have a fishing rod and bait, go ahead and start casting! \n Try catching 2 fish",["19:Got it","15:How do I fish?"]]
 		case 15: newTextBox("To fish, just hold 'F' to charge your fishing rod. Then let go to cast", 
 							["7: Okay", "10:I understand, no need to explain more"]); break

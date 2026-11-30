@@ -253,11 +253,7 @@
         {"$GMRInstance":"v4","%Name":"inst_659C4431","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_659C4431","objectId":{"name":"obj_craftTable","path":"objects/obj_craftTable/obj_craftTable.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1312.0,"y":800.0,},
       ],"layers":[],"name":"Interactives","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"CollisionsTileLayer","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"CollisionsTileLayer","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":57,"SerialiseWidth":75,"TileCompressedData":[
-          -1529,0,1,10,-14,12,1,9,-59,0,1,13,-14,0,1,13,-59,0,1,13,-14,0,1,13,-55,0,1,10,-3,12,1,8,-14,0,1,13,
-          -55,0,1,13,-18,0,1,4,-3,12,-52,0,1,13,-247,0,1,13,-51,0,1,13,-22,0,1,13,-51,0,1,13,-22,0,1,13,-51,0,
-          1,13,-22,0,1,13,-51,0,1,13,-22,0,1,13,-51,0,1,13,-22,0,1,13,-51,0,1,13,-74,0,1,13,-74,0,1,13,-74,0,1,
-          13,-21,0,1,13,-52,0,1,13,-21,0,1,13,-52,0,1,4,-3,12,-4,0,-9,12,-5,0,1,13,-71,0,-3,12,1,8,-633,0,-3,5,
-          -5,0,-5,5,-6,0,-2,5,-23,0,-6,5,-5,0,-3,5,-6,0,-5,5,-525,0,
+          -3681,0,-3,5,-5,0,-5,5,-6,0,-2,5,-23,0,-6,5,-5,0,-3,5,-6,0,-5,5,-525,0,
         ],"TileDataFormat":1,},"tilesetId":{"name":"tile_testTileset","path":"tilesets/tile_testTileset/tile_testTileset.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"MainTileLayer","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"MainTileLayer","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":57,"SerialiseWidth":75,"TileCompressedData":[
           2,63,46,-31,63,2,51,6,-10,9,9,13,19,55,61,46,58,62,22,12,-21,9,-8,63,1,46,-13,63,1,46,-4,63,1,46,-3,
