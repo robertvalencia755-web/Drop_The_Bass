@@ -6,7 +6,6 @@
   "inheritCreationOrder":false,
   "inheritLayers":false,
   "instanceCreationOrder":[
-    {"name":"inst_28F77B75","path":"rooms/Main_World/Main_World.yy",},
     {"name":"inst_38D30FC7","path":"rooms/Main_World/Main_World.yy",},
     {"name":"inst_248AD6EF","path":"rooms/Main_World/Main_World.yy",},
     {"name":"inst_44C176D1","path":"rooms/Main_World/Main_World.yy",},
@@ -224,7 +223,6 @@
         {"$GMRInstance":"v4","%Name":"inst_38D30FC7","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_38D30FC7","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"propertyId":{"name":"text","path":"objects/obj_npc/obj_npc.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"[\"Hi welcome to fish world!\",[\"1:I love you\",\"2:I love you\"]]",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1391.0,"y":800.0,},
-        {"$GMRInstance":"v4","%Name":"inst_28F77B75","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_28F77B75","objectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1166.0,"y":884.0,},
         {"$GMRInstance":"v4","%Name":"inst_248AD6EF","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_248AD6EF","objectId":{"name":"obj_water","path":"objects/obj_water/obj_water.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_water","path":"objects/obj_water/obj_water.yy",},"propertyId":{"name":"Fish_Types","path":"objects/obj_water/obj_water.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"global.anchovy, global.angelfish",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.75,"scaleY":2.25,"x":1056.0,"y":1088.0,},
@@ -255,11 +253,7 @@
         {"$GMRInstance":"v4","%Name":"inst_659C4431","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_659C4431","objectId":{"name":"obj_craftTable","path":"objects/obj_craftTable/obj_craftTable.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1312.0,"y":800.0,},
       ],"layers":[],"name":"Interactives","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"CollisionsTileLayer","depth":400,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"CollisionsTileLayer","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":57,"SerialiseWidth":75,"TileCompressedData":[
-          -1529,0,1,10,-14,12,1,9,-59,0,1,13,-14,0,1,13,-59,0,1,13,-14,0,1,13,-55,0,1,10,-3,12,1,8,-14,0,1,13,
-          -55,0,1,13,-18,0,1,4,-3,12,-52,0,1,13,-247,0,1,13,-51,0,1,13,-22,0,1,13,-51,0,1,13,-22,0,1,13,-51,0,
-          1,13,-22,0,1,13,-51,0,1,13,-22,0,1,13,-51,0,1,13,-22,0,1,13,-51,0,1,13,-74,0,1,13,-74,0,1,13,-74,0,1,
-          13,-21,0,1,13,-52,0,1,13,-21,0,1,13,-52,0,1,4,-3,12,-4,0,-9,12,-5,0,1,13,-71,0,-3,12,1,8,-633,0,-3,5,
-          -5,0,-5,5,-6,0,-2,5,-23,0,-6,5,-5,0,-3,5,-6,0,-5,5,-525,0,
+          -3681,0,-3,5,-5,0,-5,5,-6,0,-2,5,-23,0,-6,5,-5,0,-3,5,-6,0,-5,5,-525,0,
         ],"TileDataFormat":1,},"tilesetId":{"name":"tile_testTileset","path":"tilesets/tile_testTileset/tile_testTileset.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"MainTileLayer","depth":500,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"MainTileLayer","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":57,"SerialiseWidth":75,"TileCompressedData":[
           2,63,46,-31,63,2,51,6,-10,9,9,13,19,55,61,46,58,62,22,12,-21,9,-8,63,1,46,-13,63,1,46,-4,63,1,46,-3,

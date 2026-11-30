@@ -34,7 +34,7 @@ function checkFishing(key){
 	if (keyboard_check_released(key) && (bobber != noone)){
 		show_debug_message("THE KEY WAS RELEASED AND BOBBER EXISTS");
 		changeState(PlayerState.Fishing);
-		bobber.setStats(10, direction, equipment.currentBait.catchMultiplier);
+		bobber.setStats(10, direction, equipment.currentBait);
 	}
 }
 

@@ -5,7 +5,7 @@ if (num != undefined) {draw_text(x, y + offset, string(num));}
 var _mx = device_mouse_x_to_gui(0);
 var _my = device_mouse_y_to_gui(0);
 
-if (!copy && position_meeting(_mx, _my, id)) {
+if (!copy && name != undefined && name != "" && position_meeting(_mx, _my, id)) {
     var _padding = 8;
     var _textW = string_width(name);
     var _textH = string_height(name);

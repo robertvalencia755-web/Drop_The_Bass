@@ -44,6 +44,7 @@ global.fishingRod6 = {
 }
 
 function updateFishRodData(currentRod){
+	if (currentRod == undefined) return;
 	for (var i = 0; i < array_length(currentRod.fishAllowed); i++){
 		currentRod.fishAllowed[i].difficulty = currentRod.fishDifficulty[i];
 	}

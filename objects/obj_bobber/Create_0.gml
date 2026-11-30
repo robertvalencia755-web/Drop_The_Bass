@@ -3,11 +3,11 @@ function setForce(_forceMin, _forceMax){
 	forceMax = _forceMax;
 }
 
-function setStats(_lossSpeedStep, _direction, _catchMultiplier){
+function setStats(_lossSpeedStep, _direction, _catchBait){
 	speed = force;
 	lossSpeedStep = _lossSpeedStep;
 	direction = _direction;
-	catchChance *= _catchMultiplier;
+	if (_catchBait != undefined) catchChance *= _catchBait.catchMultiplier;
 }
 
 function increment(){

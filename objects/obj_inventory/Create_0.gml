@@ -64,7 +64,7 @@ function spawnRodItems(){
 		[846, 480], [1027, 480], [1208, 480]
 	];
 	
-	var _count = array_length(equipment.ownedRods);
+	var _count = is_array(equipment.ownedRods) ? array_length(equipment.ownedRods) : 0;
 	
 	for (var i = 0; i < _count; i ++){
 		var _rod = equipment.ownedRods[i];
@@ -98,7 +98,7 @@ function spawnBaitItems(){
 		[846, 846], [1027, 846], [1208, 846]
 	];
 	
-	var _count = array_length(equipment.ownedBaits);
+	var _count = is_array(equipment.ownedBaits) ? array_length(equipment.ownedBaits) : 0;
 	
 	for (var i = 0; i < _count; i ++){
 		var _bait = equipment.ownedBaits[i];
@@ -132,8 +132,8 @@ function spawnCurrentItems(){
 	
 	
 	//CURRENT ROD ===========
-	var _rodRef = currentRod.ref;
-	var _rodName = currentRod.name;
+	var _rodRef = (currentRod != undefined) ? currentRod.ref : undefined;
+	var _rodName = (currentRod != undefined) ? currentRod.name : "";
 	var _rodInst = instance_create_layer(coords[0][0], coords[0][1], layer, obj_item, {
 		item: _rodRef,
 		name: _rodName,
@@ -143,29 +143,37 @@ function spawnCurrentItems(){
 		depth: depth - 10
 	});
 	
-	_rodInst.image_xscale = 192 / sprite_get_width(_rodInst.sprite_index);
-	_rodInst.image_yscale = 192 / sprite_get_height(_rodInst.sprite_index);
+	if (_rodInst.sprite_index != -1 && sprite_get_width(_rodInst.sprite_index) > 0) {
+		_rodInst.image_xscale = 192 / sprite_get_width(_rodInst.sprite_index);
+		_rodInst.image_yscale = 192 / sprite_get_height(_rodInst.sprite_index);
+	} else {
+		_rodInst.image_xscale = 192 / 128;
+		_rodInst.image_yscale = 192 / 128;
+	}
 	
-	currentRodSlot = _rodInst
+	currentRodSlot = _rodInst;
 	array_push(spawnedItems, _rodInst);
 	
 	
 	//CURRENT BAIT ===========
-	
-	var _baitRef = currentBait.ref;
-	var _baitName = currentBait.name;
+	var _baitRef = (currentBait != undefined) ? currentBait.ref : undefined;
+	var _baitName = (currentBait != undefined) ? currentBait.name : "";
 	var _baitInst = instance_create_layer(coords[1][0], coords[1][1], layer, obj_item, {
 		item: _baitRef,
 		name: _baitName,
 		itemData: currentBait,
 		itemCategory: "BAIT",
 		isEquipped: true,
-		
 		depth: depth - 10
 	});
 	
-	_baitInst.image_xscale = 192 / sprite_get_width(_baitInst.sprite_index);
-	_baitInst.image_yscale = 192 / sprite_get_height(_baitInst.sprite_index);
+	if (_baitInst.sprite_index != -1 && sprite_get_width(_baitInst.sprite_index) > 0) {
+		_baitInst.image_xscale = 192 / sprite_get_width(_baitInst.sprite_index);
+		_baitInst.image_yscale = 192 / sprite_get_height(_baitInst.sprite_index);
+	} else {
+		_baitInst.image_xscale = 192 / 128;
+		_baitInst.image_yscale = 192 / 128;
+	}
 	
 	currentBaitSlot = _baitInst;
 	array_push(spawnedItems, _baitInst);
@@ -194,13 +202,24 @@ function spawnButtons(){
 function equipRod(newRodData){
 	currentRod = newRodData;
 	equipment.currentRod = newRodData;
-	updateFishRodData(equipment.currentRod);
+	if (equipment.currentRod != undefined) {
+		updateFishRodData(equipment.currentRod);
+	}
 	
 	if (instance_exists(currentRodSlot)){
-		currentRodSlot.item = newRodData.ref;
-		currentRodSlot.name = newRodData.name;
-		currentRodSlot.itemData = newRodData;
-		currentRodSlot.updateSprite();
+		if (newRodData != undefined) {
+			currentRodSlot.item = newRodData.ref;
+			currentRodSlot.name = newRodData.name;
+			currentRodSlot.itemData = newRodData;
+			currentRodSlot.updateSprite();
+		} else {
+			currentRodSlot.item = undefined;
+			currentRodSlot.name = "";
+			currentRodSlot.itemData = undefined;
+			currentRodSlot.sprite_index = -1;
+			currentRodSlot.image_xscale = 192 / 128;
+			currentRodSlot.image_yscale = 192 / 128;
+		}
 	}
 }
 
@@ -209,10 +228,19 @@ function equipBait(newBaitData){
 	equipment.currentBait = newBaitData;
 	
 	if (instance_exists(currentBaitSlot)){
-		currentBaitSlot.item = newBaitData.ref;
-		currentBaitSlot.name = newBaitData.name;
-		currentBaitSlot.itemData = newBaitData;
-		currentBaitSlot.updateSprite();
+		if (newBaitData != undefined) {
+			currentBaitSlot.item = newBaitData.ref;
+			currentBaitSlot.name = newBaitData.name;
+			currentBaitSlot.itemData = newBaitData;
+			currentBaitSlot.updateSprite();
+		} else {
+			currentBaitSlot.item = undefined;
+			currentBaitSlot.name = "";
+			currentBaitSlot.itemData = undefined;
+			currentBaitSlot.sprite_index = -1;
+			currentBaitSlot.image_xscale = 192 / 128;
+			currentBaitSlot.image_yscale = 192 / 128;
+		}
 	}
 }
 

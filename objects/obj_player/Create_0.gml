@@ -8,33 +8,50 @@ function changeState(state){
 	playerState = state;
 }
 
+
+//Use global fish struct reference
 function addInventory(fish, num){
 	var key = fish.key;
 	inventory[$ key] += num;
 }
 
+//Use global fish struct reference
 function removeInventory(fish, num){
 	var key = fish.key;
 	inventory[$ key] -= num;
 	return inventory[$ key];
 }
 
+//Use global fishing rod struct reference
 function changeCurrentRod(rod){
 	equipment.currentRod = rod;
 	updateFishRodData(equipment.currentRod);
 }
 
+//Use global fishing bait struct reference
 function changeCurrentBait(bait){
 	equipment.currentBait = bait;
 }
 
+//Use global fishing rod or bait struct reference
 function addToEquipment(type,item){
+	var _equipArray;
 	if (type == "ROD"){
-		array_push(equipment.ownedRods, item);
+		_equipArray = equipment.ownedRods;
 	} else if (type == "BAIT"){
-		array_push(equipment.ownedBaits, item);
+		_equipArray = equipment.ownedBaits;
 	}
 	
+	if (array_contains(_equipArray, item)) return false;
+	array_push(_equipArray, item);
+	return true;
+	
+}
+
+function roomTransfer(_room){
+	changeState(PlayerState.Locked);
+	persistent = true;
+	instance_create_layer(x, y, layer, obj_transition, {_room: _room});
 }
 
 
@@ -57,10 +74,10 @@ lastState = playerState;
 
 //Equipment
 equipment = {
-	currentRod: global.fishingRod1,
-	currentBait: global.fishingBait1,
-	ownedRods: [global.fishingRod1, global.fishingRod2],
-	ownedBaits: [global.fishingBait1, global.fishingBait2]
+	currentRod: undefined,
+	currentBait: undefined,
+	ownedRods: [],
+	ownedBaits: []
 }
 
 
