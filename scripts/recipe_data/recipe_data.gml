@@ -11,54 +11,54 @@ function setRecipeData(){
 
 	global.recipe2 = {
 		recipe: [
-		"Anchovy","None","Anchovy",
-		"None","Anchovy","None",
-		"Anchovy","None","Anchovy"
+		"Anchovy","Angelfish","Anchovy",
+		"None","None","None",
+		"None","None","None"
 		],
-		reward: Item.TwigRod,
+		reward: global.fishingRod2,
 		recipeId: 1
 	}
 
 
 	global.recipe3 = {
 		recipe: [
-		"Anchovy","None","Anchovy",
-		"None","Anchovy","None",
-		"Anchovy","None","Anchovy"
+		"Catfish","None","Blobfish",
+		"None","None","None",
+		"Angelfish","Angelfish","Anchovy"
 		],
-		reward: Item.TwigRod,
+		reward: global.fishingRod3,
 		recipeId: 2
 	}
 
 	global.recipe4 = {
 		recipe: [
-		"Anchovy","None","Anchovy",
-		"None","Anchovy","None",
-		"Anchovy","None","Anchovy"
+		"Guppy","Guppy","Mackeral",
+		"Guppy","Goldfish","Mackeral",
+		"Goldfish","Goldfish","Mackeral"
 		],
-		reward: Item.TwigRod,
+		reward: global.fishingRod4,
 		recipeId: 3
 	}
 
 
 	global.recipe5 = {
 		recipe: [
-		"Anchovy","None","Anchovy",
-		"None","Anchovy","None",
-		"Anchovy","None","Anchovy"
+		"None","Seahorse","None",
+		"Seahorse","Pufferfish","Seahorse",
+		"Anchovy","Seahorse","Anchovy"
 		],
-		reward: Item.TwigRod,
+		reward: global.fishingRod5,
 		recipeId: 4
 	}
 
 
 	global.recipe6 = {
 		recipe: [
-		"Anchovy","None","Anchovy",
-		"None","Anchovy","None",
-		"Anchovy","None","Anchovy"
+		"Snapper","Swordfish","Angelfish",
+		"Catfish","Goldfish","Guppy",
+		"Mackeral","Pufferfish","Seahorse"
 		],
-		reward: Item.TwigRod,
+		reward: global.fishingRod6,
 		recipeId: 5
 	}
 

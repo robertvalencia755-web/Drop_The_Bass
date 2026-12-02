@@ -41,7 +41,9 @@ function addToEquipment(type,item){
 	} else if (type == "BAIT"){
 		_equipArray = equipment.ownedBaits;
 	}
-	
+	else if(type == "RECIPE"){
+		_equipArray = equipment.ownedRecipes;
+	}
 	if (array_contains(_equipArray, item)) return false;
 	array_push(_equipArray, item);
 	return true;
@@ -77,7 +79,8 @@ equipment = {
 	currentRod: undefined,
 	currentBait: undefined,
 	ownedRods: [],
-	ownedBaits: []
+	ownedBaits: [],
+	ownedRecipes: []
 }
 
 
@@ -95,8 +98,6 @@ inventory = {
 	swordfish: 0,
 	whale: 0
 }
-//if player has the recipe change the number to a one
-recipe = [0,0,0,0,0,0];
 
 //Update all data
 updateFishRodData(equipment.currentRod);
