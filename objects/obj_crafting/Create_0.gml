@@ -11,3 +11,4 @@ for(i = 0; i < 9; i++){
 }
 
 crafted = false;
+double = false;

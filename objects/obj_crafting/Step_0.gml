@@ -19,14 +19,17 @@ if(keyboard_check_pressed(vk_enter)){
 			else crafted = false;
 		}
 		if(crafted){
-			obj_inventory.addToEquipment("ROD", global.recipes[i].reward);
-			for(i = 0; i < 6; i++){
-				for(j = 0; j < 9; j++){
-					if(global.recipes[i].recipe[j] != "None"){
-						obj_inventory.inventory[$ string_lower(global.recipes[i].recipe[j])] -= 1;
+			double = obj_inventory.addToEquipment("ROD", global.recipes[i].reward);
+			if(double){
+				for(i = 0; i < 6; i++){
+					for(j = 0; j < 9; j++){
+						if(global.recipes[i].recipe[j] != "None"){
+							obj_inventory.inventory[$ string_lower(global.recipes[i].recipe[j])] -= 1;
+						}
 					}
 				}
 			}
+			obj_next.changeIt = true;
 			break;
 		}
 	}
