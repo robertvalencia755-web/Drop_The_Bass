@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"DTB_track4",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":111.17857,
+  "exportDir":"",
+  "name":"DTB_track4",
+  "parent":{
+    "name":"Songs",
+    "path":"folders/Sounds/Songs.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"DTB_track4.wav",
+  "volume":1.0,
+}
