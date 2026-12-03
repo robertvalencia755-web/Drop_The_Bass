@@ -1,0 +1,1 @@
+instance_create_layer(x, y, layer, obj_transition, { _room: Tutorial_World})
