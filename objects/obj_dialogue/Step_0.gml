@@ -35,3 +35,18 @@ if (keyboard_check_pressed(vk_space)){
 		}
 	}
 }
+
+if (textSpeed != 0 && textProgress < string_length(text))
+{
+	if(!audio_is_playing(snd_dialog))
+	{
+		audio_play_sound(snd_dialog, 0, false);
+	}
+} 
+else
+{
+	if (audio_is_playing(snd_dialog))
+	{
+		audio_stop_sound(snd_dialog);
+	}
+}

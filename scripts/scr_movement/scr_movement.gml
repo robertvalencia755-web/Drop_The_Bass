@@ -8,6 +8,10 @@ function EightMovement(right, up, left, down) {
 		direction = point_direction(0, 0, hInput, vInput);
 		xSpeed = lengthdir_x(moveSpeed, direction);
 		ySpeed = lengthdir_y(moveSpeed, direction);
+		if (!audio_is_playing(snd_steps))
+		{
+			audio_play_sound(snd_steps, 0, false);
+		} 
 		
         // horizontal coll
         if (place_meeting(x + xSpeed, y, obj_wall)) {
@@ -41,5 +45,6 @@ function EightMovement(right, up, left, down) {
 		}
 	} else{
 		image_speed = 0;
+		audio_stop_sound(snd_steps);
 	}
 }

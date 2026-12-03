@@ -58,7 +58,7 @@ switch (playerState){
 		break;
 		
 	default:
-		//nothing
+		image_speed = 0;
 		break;
 	
 }

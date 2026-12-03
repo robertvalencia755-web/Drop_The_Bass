@@ -1,0 +1,1 @@
+audio_play_sound(DTB_background, 0, true);
