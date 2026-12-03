@@ -4,7 +4,7 @@ global.anchovy = {
 	ref: Item.Anchovy,
 	sprite: spr_anchovy,
 	
-	songs: [ global.testSong, global.song1 ],
+	songs: [ global.song1 ],
 	
 	difficulty: Difficulty.Hard
 }
@@ -15,7 +15,7 @@ global.angelfish = {
 	ref: Item.Angelfish,
 	sprite: spr_angelfish,
 	
-	songs: [ global.song1 ],
+	songs: [ global.song2 ],
 	
 	difficulty: Difficulty.Hard
 }
@@ -26,7 +26,7 @@ global.blobfish = {
 	ref: Item.Blobfish,
 	sprite: spr_blobfish,
 	
-	songs: [ ],
+	songs: [ global.song3 ],
 	
 	difficulty: Difficulty.Hard
 }
@@ -37,7 +37,7 @@ global.catfish = {
 	ref: Item.Catfish,
 	sprite: spr_catfish,
 	
-	songs: [ ],
+	songs: [global.song7 ],
 	
 	difficulty: Difficulty.Hard
 }
@@ -48,7 +48,7 @@ global.goldfish = {
 	ref: Item.Goldfish,
 	sprite: spr_goldfish,
 	
-	songs: [ ],
+	songs: [global.song6 ],
 	
 	difficulty: Difficulty.Hard
 }
@@ -59,7 +59,7 @@ global.guppy = {
 	ref: Item.Guppy,
 	sprite: spr_guppy,
 	
-	songs: [ ],
+	songs: [ global.song2],
 	
 	difficulty: Difficulty.Hard
 }
@@ -70,7 +70,7 @@ global.mackeral = {
 	ref: Item.Mackeral,
 	sprite: spr_mackeral,
 	
-	songs: [ ],
+	songs: [ global.song8],
 	
 	difficulty: Difficulty.Hard
 }
@@ -81,7 +81,7 @@ global.pufferfish = {
 	ref: Item.Pufferfish,
 	sprite: spr_pufferfish,
 	
-	songs: [ ],
+	songs: [ global.song5 ],
 	
 	difficulty: Difficulty.Hard
 }
@@ -92,7 +92,7 @@ global.seahorse = {
 	ref: Item.Seahorse,
 	sprite: spr_seahorse,
 	
-	songs: [ ],
+	songs: [ global.song4],
 	
 	difficulty: Difficulty.Hard
 }
@@ -103,7 +103,7 @@ global.snapper = {
 	ref: Item.Snapper,
 	sprite: spr_snapper,
 	
-	songs: [ ],
+	songs: [global.song9 ],
 	
 	difficulty: Difficulty.Hard
 }
@@ -114,7 +114,7 @@ global.swordfish = {
 	ref: Item.Swordfish,
 	sprite: spr_swordfish,
 	
-	songs: [ ],
+	songs: [global.song5 ],
 	
 	difficulty: Difficulty.Hard
 }
@@ -125,7 +125,7 @@ global.whale = {
 	ref: Item.Whale,
 	sprite: spr_whale,
 	
-	songs: [ ],
+	songs: [global.song10 ],
 	
 	difficulty: Difficulty.Hard
 }
