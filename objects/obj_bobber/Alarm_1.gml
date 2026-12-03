@@ -1,4 +1,4 @@
-
+ 
 
 var slower = calcThrowSlow(lossSpeedStep, force);
 speed = max(0, speed - slower);

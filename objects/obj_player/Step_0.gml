@@ -12,6 +12,8 @@ switch (playerState){
 		break;
 		
 	case PlayerState.Fishing:
+		castSoundPlayed = false;
+		audio_stop_sound(snd_cast);
 		//check for fishing key
 		checkFishing(fishingKey);
 	
@@ -34,6 +36,12 @@ switch (playerState){
 		break;
 		
 	case PlayerState.Casting:
+		image_speed = 0;
+		if (!castSoundPlayed)
+		{
+			audio_play_sound(snd_cast, 0, false);
+			castSoundPlayed = true;
+		}
 		checkFishing(fishingKey);
 	
 		break;

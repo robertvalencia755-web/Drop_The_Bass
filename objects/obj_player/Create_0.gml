@@ -73,6 +73,7 @@ fishingKey = ord("F");
 playerState = PlayerState.Explore;
 currentFish = undefined;
 lastState = playerState;
+castSoundPlayed = false;
 
 //Equipment
 equipment = {

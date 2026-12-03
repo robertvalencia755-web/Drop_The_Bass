@@ -122,6 +122,7 @@
     {"id":{"name":"DTB_track7","path":"sounds/DTB_track7/DTB_track7.yy",},},
     {"id":{"name":"DTB_track8","path":"sounds/DTB_track8/DTB_track8.yy",},},
     {"id":{"name":"DTB_track9","path":"sounds/DTB_track9/DTB_track9.yy",},},
+    {"id":{"name":"snd_cast","path":"sounds/snd_cast/snd_cast.yy",},},
     {"id":{"name":"snd_dialog","path":"sounds/snd_dialog/snd_dialog.yy",},},
     {"id":{"name":"snd_steps","path":"sounds/snd_steps/snd_steps.yy",},},
     {"id":{"name":"Sound1","path":"sounds/Sound1/Sound1.yy",},},

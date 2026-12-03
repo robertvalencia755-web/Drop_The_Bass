@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"DTB_background.wav",
-  "volume":0.39,
+  "volume":0.1,
 }
