@@ -142,6 +142,7 @@
     {"id":{"name":"spr_checkMark","path":"sprites/spr_checkMark/spr_checkMark.yy",},},
     {"id":{"name":"spr_close","path":"sprites/spr_close/spr_close.yy",},},
     {"id":{"name":"spr_coralCaster","path":"sprites/spr_coralCaster/spr_coralCaster.yy",},},
+    {"id":{"name":"spr_craft","path":"sprites/spr_craft/spr_craft.yy",},},
     {"id":{"name":"spr_dialogue","path":"sprites/spr_dialogue/spr_dialogue.yy",},},
     {"id":{"name":"spr_failure","path":"sprites/spr_failure/spr_failure.yy",},},
     {"id":{"name":"spr_fishrods","path":"sprites/spr_fishrods/spr_fishrods.yy",},},

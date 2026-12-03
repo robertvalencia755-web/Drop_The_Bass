@@ -6,7 +6,7 @@ var coords = [
 //will hold an array of slot objects that hold either the fishes name or None
 table = [];
 for(i = 0; i < 9; i++){
-	_ins = instance_create_layer(coords[i][0],coords[i][1],layer,obj_slot, {depth: depth - 10})
+	var _ins = instance_create_layer(coords[i][0],coords[i][1],layer,obj_slot, {depth: depth - 10})
 	array_push(table, _ins)
 }
 
