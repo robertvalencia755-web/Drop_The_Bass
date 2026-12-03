@@ -20,7 +20,8 @@ function dialogueResponses(){
 		case 6: newTextBox("Well first you need to get some gear. Heres a recipe to craft a basic fishing rod and bait. \n You can use these fish to craft it", 
 							["7:Okay, whats next?"]); 
 							//obj.player.addRecipe();
-							obj_player.addInventory(global.anchovy, 3); break;
+							obj_player.addInventory(global.anchovy, 5);
+							obj_player.addToEquipment("RECIPE", 0); break;
 		
 		//THIS MAY CHANGE BASED ON HOW CRAFTING IS IMPLEMENTED
 		case 7: newTextBox("Use 'ESCAPE' to open your inventory and access your crafting menu.");
