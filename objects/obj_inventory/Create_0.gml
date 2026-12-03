@@ -119,6 +119,7 @@ function spawnBaitItems(){
 	}
 }
 
+
 //THESE SPRITES WILL BE 192x192
 // (1567, 389)
 // (1567, 751)

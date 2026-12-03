@@ -21,7 +21,7 @@ if (mouse_check_button_pressed(mb_left) && position_meeting(_mx, _my, id)){
 		array_push(_tableNames,table[i].fish);
 	}
 	for(var i=0; i < _length; i++){
-		crafted = array_equals(_tableNames, global.recipes[i].recipe);
+		crafted = array_equals(_tableNames, global.recipes[i].recipe) && array_contains(obj_inventory.equipment.ownedRecipes, global.recipes[i]);
 		if(crafted){
 			show_debug_message("Equals?");
 			notDouble = obj_inventory.addToEquipment("ROD", global.recipes[i].reward);

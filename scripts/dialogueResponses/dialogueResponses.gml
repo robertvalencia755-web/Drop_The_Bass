@@ -21,7 +21,7 @@ function dialogueResponses(){
 							["7:Okay, whats next?"]); 
 							//obj.player.addRecipe();
 							obj_player.addInventory(global.anchovy, 5);
-							obj_player.addToEquipment("RECIPE", 0); break;
+							obj_player.addToEquipment("RECIPE", global.recipe1); break;
 		
 		//THIS MAY CHANGE BASED ON HOW CRAFTING IS IMPLEMENTED
 		case 7: newTextBox("Use 'ESCAPE' to open your inventory and access your crafting menu.");
