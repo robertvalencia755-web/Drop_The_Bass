@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":117.48213,
+  "duration":66.816284,
   "exportDir":"",
   "name":"DTB_track5",
   "parent":{
