@@ -5,7 +5,7 @@ if(keyboard_check_pressed(ord("E"))){
 		if(playerState != PlayerState.Locked){
 			//then goes through the text array and calls the newTextBox funtion which puts all the texts in a queue
 			with(other){
-				newTextBox(text,textResponses)
+				newTextBox(text[20]);
 			}
 		}
 	}

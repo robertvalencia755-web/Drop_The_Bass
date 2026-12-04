@@ -1,6 +1,7 @@
 switch (playerState){
 	
 	case PlayerState.Explore:
+		reelSoundPlayed = false;
 		
 		//Player movement logic
 		EightMovementControls(ord("D"), ord("A"), ord("W"), ord("S"));
@@ -14,7 +15,11 @@ switch (playerState){
 	case PlayerState.Fishing:
 		castSoundPlayed = false;
 		audio_stop_sound(snd_cast);
-		audio_play_sound(snd_reelout, 0, false);
+		if (!reelSoundPlayed)
+		{
+			audio_play_sound(snd_reelout, 0, false);
+			reelSoundPlayed = true;
+		}
 		//check for fishing key
 		checkFishing(fishingKey);
 	
@@ -71,3 +76,5 @@ switch (playerState){
 		break;
 	
 }
+
+depth = -y;

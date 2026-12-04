@@ -61,6 +61,8 @@ function setRecipeData(){
 		reward: global.fishingRod6,
 		rewardType: "ROD"
 	}
+	
+	
 
 	global.recipes = [global.recipe1, global.recipe2, global.recipe3, global.recipe4, global.recipe5, global.recipe6]
 }

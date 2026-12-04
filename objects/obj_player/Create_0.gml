@@ -74,6 +74,7 @@ playerState = PlayerState.Explore;
 currentFish = undefined;
 lastState = playerState;
 castSoundPlayed = false;
+reelSoundPlayed = false;
 
 //Equipment
 equipment = {

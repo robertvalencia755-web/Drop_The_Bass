@@ -60,6 +60,9 @@ function dialogueResponses(){
 		case 18: newTextBox("To upgrade your gear, you must find recipes hidden around the world, and then craft it!", //CHANGE BASED ON HOW CRAFTING WILL WORK ==================
 							["10:I understand"]); break
 		case 19: newTextBox("Alright enough yapping then, go ahead and try catching 2 fish. \n Good Luck!"); break;
+		
+		//BUFFNUT
+		case 20: newTextBox("I'm buff nut. I am so freaking buff."); break;
 		default: break
 	}
 }
