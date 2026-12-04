@@ -16,3 +16,7 @@ if(keyboard_check_pressed(ord("H"))){
 if(keyboard_check_pressed(ord("K"))){
 	addInventory(global.anchovy,10);
 }
+
+if(keyboard_check_pressed(ord("Z"))){
+	addToEquipment("RECIPE", global.recipe2);
+}
