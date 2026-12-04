@@ -29,7 +29,7 @@ function dialogueResponses(){
 		case 8: newTextBox("Then use your mouse to drag items from your inventory to the table. \n Make sure to put them in the order the recipe requires");
 				newTextBox("Come back to me when you crafted your rod");
 							with (obj_npc){
-								instance_create_layer(x, y, layer, obj_npc, { text: ["use the arrow keys to navigate the response menu",["9:Where am I?","14:How do I fish?"]]});
+								instance_create_layer(x, y, layer, obj_npc, { text: ["use the arrow keys to navigate the response menu",["9:Where am I?","14:How do I fish?"]], npc_sprite: spr_npc});
 								instance_destroy();
 							}
 							break;

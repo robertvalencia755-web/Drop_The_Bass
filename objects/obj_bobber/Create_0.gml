@@ -37,5 +37,5 @@ objOn = noone;
 bob = true;
 
 // Bobber line attachment offset (relative to bobber center)
-bobberOffsetX = 10;
-bobberOffsetY = 10;
+bobberOffsetX = 0;
+bobberOffsetY = 0;

@@ -12,7 +12,8 @@ function checkFishing(key){
 			} else { //OBJ_BOBBER DOESNT EXIST
 				show_debug_message("BOBBER DOESNT EXIST NOW MAKE THE BOBBER")
 				changeState(PlayerState.Casting)
-				instance_create_layer(x, y, "Instances", obj_bobber);
+				changeRodOffset();
+				instance_create_layer(x + rodOffsetX, y + rodOffsetY, "Instances", obj_bobber);
 			}
 			
 		} else{ //IF THIS ISNT THE FIRST TIME YOU ARE PRESSING

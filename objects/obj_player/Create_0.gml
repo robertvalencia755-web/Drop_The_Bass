@@ -56,6 +56,11 @@ function roomTransfer(_room){
 	instance_create_layer(x, y, layer, obj_transition, {_room: _room});
 }
 
+function changeRodOffset(){
+		if (direction == 180 or direction == 270) {rodOffsetX = -10;}
+		if (direction == 0 or direction == 90) {rodOffsetX = 10;}	
+}
+
 
 //Movement variables
 xSpeed = 0;
@@ -65,7 +70,7 @@ direction = 270;
 
 //Fishing rod tip offset (adjust when rod sprite/positions are ready)
 rodOffsetX = 0;
-rodOffsetY = 0;
+rodOffsetY = -15;
 fishingKey = ord("F");
 
 
