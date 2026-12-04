@@ -76,5 +76,3 @@ switch (playerState){
 		break;
 	
 }
-
-depth = -y;

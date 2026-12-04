@@ -7,3 +7,4 @@ if(!crafted){
 }
 
 instance_destroy(obj_slot);
+instance_destroy(obj_recipe);

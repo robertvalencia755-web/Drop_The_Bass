@@ -20,8 +20,9 @@ function dialogueResponses(){
 		case 6: newTextBox("Well first you need to get some gear. Heres a recipe to craft a basic fishing rod and bait. \n You can use these fish to craft it", 
 							["7:Okay, whats next?"]); 
 							//obj.player.addRecipe();
-							obj_player.addInventory(global.anchovy, 5);
-							obj_player.addToEquipment("RECIPE", global.recipe1); break;
+							obj_player.addInventory(global.anchovy, 6);
+							obj_player.addToEquipment("RECIPE", global.recipe1); 
+							obj_player.addToEquipment("RECIPE", global.recipe7); break;
 		
 		//THIS MAY CHANGE BASED ON HOW CRAFTING IS IMPLEMENTED
 		case 7: newTextBox("Use 'ESCAPE' to open your inventory and access your crafting menu.");
@@ -64,5 +65,60 @@ function dialogueResponses(){
 		//BUFFNUT
 		case 20: newTextBox("I'm buff nut. I am so freaking buff."); break;
 		default: break
+		
+				//spr_sunburnt10 BUFFNUT [recipe2]
+		case 40: newTextBox("I'm buff nut. I am so freaking buff.");
+		case 41: newTextBox("You don't want anything to do with this playa.");
+		case 42: newTextBox("God I'm so shredded.");
+		case 43: newTextBox("I don't need this anymore, take my bait recipe");
+		obj_player.addToEquipment("RECIPE", global.recipe2); break;
+
+		//spr_sunburnt11 Butterfly
+		case 44: newTextBox("They call me Butterfly, you will never see my text /n you dirty hardboiled."); break;
+
+		//spr_sunburnt12 Hug Man
+		case 45: newTextBox("I would love a sweet hug from you."); break;
+
+		//spr_sunburnt Meat Salad
+		case 46: newTextBox("God I'm disguisting"); break;
+
+		//spr_sunburnt2 Banana Bum
+		case 47: newTextBox("It was all yellow."); break;
+
+		//spr_sunburnt3 Zen Benji
+		case 48: newTextBox("Im coolin brah."); break;
+
+		//spr_sunburnt4 Real Crab
+		case 49: newTextBox("shkakakaka shakkaak shakak /n shakaka shkaakaka"); break;
+
+		//spr_sunburnt5 Young Worm [recipe3]
+		case 50: newTextBox("Hey dude. Nice kicks.");
+		case 51: newTextBox("Take this recipe, major good things coming your way.");
+		obj_player.addToEquipment("RECIPE", global.recipe3); break;
+
+		//spr_sunburnt6 Melting Fiend [recipe4]
+		case 52: newTextBox("Everything hurts.");
+		case 53: newTextBox("I haven't seen her in so long...");
+		case 54: newTextBox("Take this recipe, it reminds me of her.");
+		obj_player.addToEquipment("RECIPE", global.recipe4); break;
+
+		//spr_sunburnt7 Friendly Dog [recipe5]
+		case 55: newTextBox("BARK BARK BARK BARK BARK!");
+		case 56: newTextBox("ARRROOO AROOOOOO, yo");
+		case 57: newTextBox("My bad about dat yo. Take this recipe");
+		obj_player.addToEquipment("RECIPE", global.recipe5); break;
+
+		//spr_sunburnt8 Chill Cipher
+		case 58: newTextBox("I'm sort of like that guy from gravity falls."); break;
+
+		//spr_sunburnt9 Burnt Prophet [recipe6]
+		case 59: newTextBox("You have come from a far away world.");
+		case 60: newTextBox("You don't belong here.",
+				   ["61: I am here to fish.", "61: I want the whale"]); break;
+		case 61: newTextBox("I see. This will help you, its a recipe");
+		case 62: newTextBox("It was passed down to me from the Sunmother.");
+		case 63: newTextBox("It will help you, goodluck Chum.");
+		obj_player.addToEquipment("RECIPE", global.recipe6); break;
+
 	}
 }
