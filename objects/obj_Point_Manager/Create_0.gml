@@ -7,6 +7,7 @@ function downloadFromBus(){
 		other.mapDiff = mapDiff;
 		other.noteSpeed = song.noteSpeed[mapDiff];
 		other.autoStop = autoStop;
+		other.currentRoom = currentRoom;
 	}
 
 }

@@ -7,6 +7,7 @@ var _my = device_mouse_y_to_gui(0);
 
 if (!copy && name != undefined && name != "" && position_meeting(_mx, _my, id)) {
     var _padding = 8;
+	
     var _textW = string_width(name);
     var _textH = string_height(name);
         

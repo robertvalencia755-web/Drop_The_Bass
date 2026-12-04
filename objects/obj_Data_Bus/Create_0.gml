@@ -7,6 +7,7 @@ enum Difficulty {Easy, Medium, Hard};
 multiplier = 1;
 song = undefined;
 mapDiff = undefined;
+currentRoom = undefined;
 
 //Player Attributes
 inventory = undefined;
@@ -37,11 +38,12 @@ function reset(){
 	resetInventory();
 }
 
-function playerUploadToBus(song, mapDiff, bait, inventory){
+function playerUploadToBus(song, mapDiff, bait, inventory, currentRoom){
 	self.song = song;
 	self.mapDiff = mapDiff
 	if (bait != undefined) self.multiplier = bait.catchMultiplier;
 	self.inventory = inventory;
+	self.currentRoom = currentRoom;
 }
 
 function inventoryUploadToBus(){
