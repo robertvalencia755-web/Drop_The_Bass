@@ -74,7 +74,7 @@ function dialogueResponses(){
 		obj_player.addToEquipment("RECIPE", global.recipe2); break;
 
 		//spr_sunburnt11 Butterfly
-		case 44: newTextBox("They call me Butterfly, you will never see my text /n you dirty hardboiled."); break;
+		case 44: newTextBox("They call me Butterfly, you will never see my text \n you dirty hardboiled."); break;
 
 		//spr_sunburnt12 Hug Man
 		case 45: newTextBox("I would love a sweet hug from you."); break;
@@ -89,7 +89,7 @@ function dialogueResponses(){
 		case 48: newTextBox("Im coolin brah."); break;
 
 		//spr_sunburnt4 Real Crab
-		case 49: newTextBox("shkakakaka shakkaak shakak /n shakaka shkaakaka"); break;
+		case 49: newTextBox("shkakakaka shakkaak shakak \n shakaka shkaakaka"); break;
 
 		//spr_sunburnt5 Young Worm [recipe3]
 		case 50: newTextBox("Hey dude. Nice kicks.");

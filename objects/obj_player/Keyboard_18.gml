@@ -13,3 +13,4 @@ if(keyboard_check_pressed(ord("K"))){
 if (keyboard_check_pressed(ord("Z"))){
 	addToEquipment("RECIPE", global.recipe2);
 }
+
