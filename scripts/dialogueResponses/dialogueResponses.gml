@@ -68,10 +68,11 @@ function dialogueResponses(){
 		
 				//spr_sunburnt10 BUFFNUT [recipe2]
 		case 40: newTextBox("I'm buff nut. I am so freaking buff.");
-		case 41: newTextBox("You don't want anything to do with this playa.");
-		case 42: newTextBox("God I'm so shredded.");
-		case 43: newTextBox("I don't need this anymore, take my bait recipe");
-		obj_player.addToEquipment("RECIPE", global.recipe2); break;
+		newTextBox("You want to catch some fish?\nBring me a goldfish and I'll show you how to make a cool rod.",
+		["41:I have the fish.","42:I'll get you that fish."]); break;
+		case 41: newTextBox("This is gonna be so yummy.");
+		recipeQuest(global.goldfish,1,global.recipe2); break;
+		case 42: newTextBox("Hurry up kid.") break;
 
 		//spr_sunburnt11 Butterfly
 		case 44: newTextBox("They call me Butterfly, you will never see my text \n you dirty hardboiled."); break;
@@ -93,32 +94,39 @@ function dialogueResponses(){
 
 		//spr_sunburnt5 Young Worm [recipe3]
 		case 50: newTextBox("Hey dude. Nice kicks.");
-		case 51: newTextBox("Take this recipe, major good things coming your way.");
-		obj_player.addToEquipment("RECIPE", global.recipe3); break;
+		newTextBox("Want to know how to make the coolest rod? I gotchu you bro.\nJust bring me a mackeral.",
+		["51:I have the fish.","42:I'll get you that fish."]);break;
+		case 51: newTextBox("This is gonna be so yummy.");
+		recipeQuest(global.mackeral,1,global.recipe3); break;
 
 		//spr_sunburnt6 Melting Fiend [recipe4]
 		case 52: newTextBox("Everything hurts.");
-		case 53: newTextBox("I haven't seen her in so long...");
-		case 54: newTextBox("Take this recipe, it reminds me of her.");
-		obj_player.addToEquipment("RECIPE", global.recipe4); break;
-
+				newTextBox("I haven't seen her in so long...");
+				newTextBox("She loved anglefish.. She also made the coolest fishing rod..",
+				["53:I have the fish.","54:I'll get you that fish."]); break;
+		case 53: recipeQuest(global.angelfish,1,global.recipe4); break;
+		case 54: newTextBox("Nothing can cure my broken heart.."); break;
 		//spr_sunburnt7 Friendly Dog [recipe5]
 		case 55: newTextBox("BARK BARK BARK BARK BARK!");
-		case 56: newTextBox("ARRROOO AROOOOOO, yo");
-		case 57: newTextBox("My bad about dat yo. Take this recipe");
-		obj_player.addToEquipment("RECIPE", global.recipe5); break;
+				newTextBox("ARRROOO AROOOOOO, yo");
+				newTextBox("Sorry yo. I'm pretty hungry doh, could you get me a pufferfish?",
+				["56:I have the fish.","57:I'll get you that fish."]);break;
+		case 56: recipeQuest(global.pufferfish,1,global.recipe5); break;
+		case 57: newTextBox("Ok whatever you say bro. ARROOOOOO ARROOOO"); break;
 
 		//spr_sunburnt8 Chill Cipher
 		case 58: newTextBox("I'm sort of like that guy from gravity falls."); break;
 
 		//spr_sunburnt9 Burnt Prophet [recipe6]
 		case 59: newTextBox("You have come from a far away world.");
-		case 60: newTextBox("You don't belong here.",
-				   ["61: I am here to fish.", "61: I want the whale"]); break;
-		case 61: newTextBox("I see. This will help you, its a recipe");
-		case 62: newTextBox("It was passed down to me from the Sunmother.");
-		case 63: newTextBox("It will help you, goodluck Chum.");
-		obj_player.addToEquipment("RECIPE", global.recipe6); break;
+				newTextBox("You don't belong here.",
+				["60: I am here to fish.", "60: I want to go home."]); break;
+		case 60: newTextBox("I see. This can help you, its a recipe");
+				newTextBox("It was passed down to me from the Sunmother.");
+				newTextBox("You will need to give me the whale. Fair trade no?",
+				["61:I have the fish. Easy.","62:what"]);break;
+		case 61: recipeQuest(global.whale,1,global.recipe6);break;
+		case 62: newTextBox("Should be easy for someone with your potential.");
 
 		
 		case 64: if (instance_exists(obj_player)) obj_player.roomTransfer(Main_World); break;
