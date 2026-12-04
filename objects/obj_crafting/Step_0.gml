@@ -41,7 +41,15 @@ if (mouse_check_button_pressed(mb_left) && position_meeting(_mx, _my, id)){
 	}
 }
 
-for(var i = 0; i < array_length(_ownedRecipes); i++){
-	showResult.result = array_equals(_tableNames, _ownedRecipes[i].recipe);
-	showResult.sprite = _ownedRecipes[i].reward.sprite;
+showResult.result = false;
+showResult.sprite = noone;
+
+for(var i = 0; i < array_length(_ownedRecipes); i++){  
+    if (array_equals(_tableNames, _ownedRecipes[i].recipe)) {
+        showResult.result = true;
+        showResult.sprite = _ownedRecipes[i].reward.sprite;
+
+        break;
+    }
 }
+

@@ -26,15 +26,16 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v2","%Name":"recipeFoundText","filters":[],"listItems":[],"multiselect":false,"name":"recipeFoundText","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"[\"You found a recipe!\", [\"64:\"]]","varType":4,},
+    {"$GMObjectProperty":"v2","%Name":"text","filters":[],"listItems":[],"multiselect":false,"name":"text","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"\"You found a recipe!\"","varType":2,},
+    {"$GMObjectProperty":"v2","%Name":"foundRecipe","filters":[],"listItems":[],"multiselect":false,"name":"foundRecipe","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"global.recipe8","varType":4,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_water",
-    "path":"sprites/spr_water/spr_water.yy",
+    "name":"spr_findRecipe",
+    "path":"sprites/spr_findRecipe/spr_findRecipe.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

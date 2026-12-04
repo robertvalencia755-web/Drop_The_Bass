@@ -165,6 +165,7 @@
     {"id":{"name":"spr_craft","path":"sprites/spr_craft/spr_craft.yy",},},
     {"id":{"name":"spr_dialogue","path":"sprites/spr_dialogue/spr_dialogue.yy",},},
     {"id":{"name":"spr_failure","path":"sprites/spr_failure/spr_failure.yy",},},
+    {"id":{"name":"spr_findRecipe","path":"sprites/spr_findRecipe/spr_findRecipe.yy",},},
     {"id":{"name":"spr_fishrods","path":"sprites/spr_fishrods/spr_fishrods.yy",},},
     {"id":{"name":"spr_giveUp","path":"sprites/spr_giveUp/spr_giveUp.yy",},},
     {"id":{"name":"spr_glakePondSign","path":"sprites/spr_glakePondSign/spr_glakePondSign.yy",},},

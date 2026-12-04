@@ -1,3 +1,4 @@
-if(keyboard_check_pressed(ord("T"))){
-	tutorialCompleted();
+
+if (keyboard_check_pressed(ord("H"))){
+	tutorialCompleted();	
 }
