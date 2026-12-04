@@ -72,6 +72,5 @@ function requirementComplete(requirement){
 
 function tutorialCompleted(){
 	newTextBox("Seems like you are ready to venture off to the rest of the world");
-	newTextBox("Ill take down the fences now. Good luck!");
-	_obj_player.roomTransfer(Main_World);
+	newTextBox("Ill take down the fences now. Good luck!", ["64:Thank you Fish-Stick!"]);
 }
