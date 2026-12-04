@@ -1,5 +1,8 @@
 table = [];
-
+showResult = {
+	result: false,
+	sprite: noone
+};
 crafted = false;
 
 function createCraftingTable(){
@@ -9,7 +12,7 @@ function createCraftingTable(){
 		[900, 666], [1081, 666], [1262, 666]
 	];
 	for(var i = 0; i < 9; i++){
-		var _ins = instance_create_layer(coords[i][0],coords[i][1],layer,obj_slot, {depth: depth - 10})
+		var _ins = instance_create_layer(coords[i][0],coords[i][1],layer,obj_slot, {depth: depth + 10})
 		array_push(table, _ins)
 	}
 }

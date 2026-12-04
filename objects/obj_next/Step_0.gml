@@ -6,7 +6,7 @@ if ((mouse_check_button_pressed(mb_left) && position_meeting(_mx, _my, id)) || c
 	var _spawnedItems = obj_inventory.spawnedItems;
 	obj_inventory.craftingOn = !obj_inventory.craftingOn;
 	if(obj_inventory.craftingOn && !instance_exists(obj_crafting)){
-		instance_create_layer(927,896,obj_inventory.layer, obj_crafting, {depth: depth - 10})
+		instance_create_layer(1235,870,obj_inventory.layer, obj_crafting, {depth: depth - 10})
 		if (is_array(_spawnedItems)) {
 			for (var i = array_length(_spawnedItems) - 1; i >= 0; i--) {
 				if (instance_exists(_spawnedItems[i]) && _spawnedItems[i].object_index == obj_item) {

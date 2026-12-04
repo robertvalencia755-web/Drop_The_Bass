@@ -119,6 +119,12 @@ function dialogueResponses(){
 		case 62: newTextBox("It was passed down to me from the Sunmother.");
 		case 63: newTextBox("It will help you, goodluck Chum.");
 		obj_player.addToEquipment("RECIPE", global.recipe6); break;
+		case 64: obj_player.addToEquipment("RECIPE", global.recipe7); break;
+		case 65: obj_player.addToEquipment("RECIPE", global.recipe8); break;
+		case 66: obj_player.addToEquipment("RECIPE", global.recipe9); break;
+		case 67: obj_player.addToEquipment("RECIPE", global.recipe10); break;
+		case 68: obj_player.addToEquipment("RECIPE", global.recipe11); break;
+		case 69: obj_player.addToEquipment("RECIPE", global.recipe12); break;
 
 	}
 }
