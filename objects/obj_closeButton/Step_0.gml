@@ -6,3 +6,9 @@ if (mouse_check_button_pressed(mb_left) && position_meeting(_mx, _my, id)) {
 		event_perform(ev_keypress, vk_escape);
 	}
 }
+
+if (position_meeting(_mx, _my, id)){
+	image_alpha = 0.7;
+} else{
+	image_alpha = 1;
+}

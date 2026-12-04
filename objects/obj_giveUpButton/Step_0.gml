@@ -12,5 +12,11 @@ if (mouse_check_button_pressed(mb_left) && position_meeting(_mx, _my, id)) {
 		instance_destroy(obj_rhythmPauseMenu);
 	}
 	audio_stop_all();
-	room_goto(Main_World);
+	instance_create_depth(room_width/2, room_height/2, -9999, obj_transition, {_room: obj_Data_Bus.currentRoom});
+}
+
+if (position_meeting(_mx, _my, id)){
+	image_alpha = 0.7;
+} else{
+	image_alpha = 1;
 }

@@ -3,6 +3,7 @@ var _my = device_mouse_y_to_gui(0);
 
 
 if ((mouse_check_button_pressed(mb_left) && position_meeting(_mx, _my, id)) || changeIt ) {
+	sprite_index = spr_InventSwitch
 	var _spawnedItems = obj_inventory.spawnedItems;
 	obj_inventory.craftingOn = !obj_inventory.craftingOn;
 	if(obj_inventory.craftingOn && !instance_exists(obj_crafting)){
@@ -19,10 +20,17 @@ if ((mouse_check_button_pressed(mb_left) && position_meeting(_mx, _my, id)) || c
 		}	
 	}
 	else{
+		sprite_index = spr_CraftSwitch;
 		if(instance_exists(obj_crafting)) with(obj_crafting) instance_destroy();
 		obj_inventory.spawnRodItems();
 		obj_inventory.spawnCurrentItems();
 		obj_inventory.spawnBaitItems();
 	}
 	changeIt = false;
+}
+
+if (position_meeting(_mx, _my, id)){
+	image_alpha = 0.7;
+} else{
+	image_alpha = 1;
 }
