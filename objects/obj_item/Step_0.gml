@@ -34,15 +34,17 @@ if (copy && mouse_check_button_released(mb_left)){
 	}
 	
 	if(instance_exists(obj_slot)){
-		if(place_meeting(x,y,obj_slot) && original.num > 0){
+		if(place_meeting(x,y,obj_slot)){
 			_ins = instance_place(x,y,obj_slot)
-			with(_ins){
-				fish = other.name;
-				sprite_index = other.sprite_index;
-				original = other.original;
+			if(_ins.fish == "None" && original.num > 0){
+				with(_ins){
+					fish = other.name;
+					sprite_index = other.sprite_index;
+					original = other.original;
+				}
+				original.num -= 1;
+				updateSprite();
 			}
-			original.num -= 1;
-			updateSprite();
 		}
 	}
 	
