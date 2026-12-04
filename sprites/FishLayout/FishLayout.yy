@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":4,
   "parent":{
-    "name":"Menu Sprites",
-    "path":"folders/Sprites/Menu Sprites.yy",
+    "name":"CraftingMenu",
+    "path":"folders/Sprites/Menu Sprites/CraftingMenu.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

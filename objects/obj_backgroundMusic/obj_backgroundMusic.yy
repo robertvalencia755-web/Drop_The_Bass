@@ -9,8 +9,8 @@
   "name":"obj_backgroundMusic",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Music Objects",
+    "path":"folders/Objects/Music Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,
