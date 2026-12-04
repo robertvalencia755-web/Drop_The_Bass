@@ -190,6 +190,7 @@
     {"id":{"name":"spr_pufferfish","path":"sprites/spr_pufferfish/spr_pufferfish.yy",},},
     {"id":{"name":"spr_quit","path":"sprites/spr_quit/spr_quit.yy",},},
     {"id":{"name":"spr_recipe","path":"sprites/spr_recipe/spr_recipe.yy",},},
+    {"id":{"name":"spr_recipeBackground","path":"sprites/spr_recipeBackground/spr_recipeBackground.yy",},},
     {"id":{"name":"spr_rhythmBackground","path":"sprites/spr_rhythmBackground/spr_rhythmBackground.yy",},},
     {"id":{"name":"spr_ribbait","path":"sprites/spr_ribbait/spr_ribbait.yy",},},
     {"id":{"name":"spr_seahorse","path":"sprites/spr_seahorse/spr_seahorse.yy",},},

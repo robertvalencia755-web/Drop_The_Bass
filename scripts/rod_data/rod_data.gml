@@ -5,6 +5,7 @@ global.fishingRod1 = {
 	name: "Twig Rod",
 	ref: Item.TwigRod,
 	fishAllowed: [global.anchovy],
+	sprite: spr_twigRod,
 	fishDifficulty: [Difficulty.Medium]
 }
 
@@ -12,6 +13,7 @@ global.fishingRod2 = {
 	name: "Coral Caster",
 	ref: Item.CoralCaster,
 	fishAllowed: [global.anchovy ],
+	sprite: spr_coralCaster,
 	fishDifficulty: [Difficulty.Hard]
 }
 
@@ -19,6 +21,7 @@ global.fishingRod3 = {
 	name: "The Hooker",
 	ref: Item.TheHooker,
 	fishAllowed: [ ],
+	sprite: spr_theHooker,
 	fishDifficulty: [ ]
 }
 
@@ -33,6 +36,7 @@ global.fishingRod5 = {
 	name: "Big Bertha",
 	ref: Item.BigBertha,
 	fishAllowed: [ ],
+	sprite: spr_bigBertha,
 	fishDifficulty: [ ]
 }
 
@@ -40,6 +44,7 @@ global.fishingRod6 = {
 	name: "The Holy Rod",
 	ref: Item.HolyRod,
 	fishAllowed: [ ],
+	sprite: spr_holyRod,
 	fishDifficulty: [ ]
 }
 
