@@ -6,5 +6,6 @@ if (mouse_check_button_pressed(mb_left) && fish != "None") {
         sprite_index = spr_slot;
 		fish = "None";
 		original.num += 1;
+		original = noone;
     }
 }
