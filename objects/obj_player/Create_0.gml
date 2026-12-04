@@ -51,6 +51,7 @@ function addToEquipment(type,item){
 }
 
 function roomTransfer(_room){
+	prevRoomTutorial = (room == Tutorial_World);
 	changeState(PlayerState.Locked);
 	persistent = true;
 	instance_create_layer(x, y, layer, obj_transition, {_room: _room});
@@ -80,7 +81,7 @@ currentFish = undefined;
 lastState = playerState;
 castSoundPlayed = false;
 reelSoundPlayed = false;
-prevRoomTutorial = true;
+prevRoomTutorial = false;
 
 //Equipment
 equipment = {
