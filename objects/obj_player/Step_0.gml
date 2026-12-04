@@ -40,13 +40,18 @@ switch (playerState){
 		
 	case PlayerState.Casting:
 		image_speed = 0;
+				switch(direction) {
+				case 0: sprite_index = spr_playerRightRod; break;
+				case 90: sprite_index = spr_playerUpRod; break;
+				case 180: sprite_index = spr_playerLeftRod; break;
+				case 270: sprite_index = spr_playerDownRod; break;
+		}
 		if (!castSoundPlayed)
 		{
 			audio_play_sound(snd_cast, 0, false);
 			castSoundPlayed = true;
 		}
 		checkFishing(fishingKey);
-	
 		break;
 	
 	case PlayerState.Rhythm:
