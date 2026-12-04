@@ -61,9 +61,9 @@ function spawnRodItems(){
 	// Spawn obj_item with item: rod.ref
 	
 	var coords = [
-		[846, 297], [1027, 297], [1208, 297],
-		[846, 480], [1027, 480], [1208, 480]
-	];
+        [919, 355], [1102, 355], [1283, 355],
+        [919, 538], [1102, 538], [1283, 538]
+    ];
 	
 	var _count = is_array(equipment.ownedRods) ? array_length(equipment.ownedRods) : 0;
 	
@@ -95,9 +95,9 @@ function spawnBaitItems(){
 	//For each bait inside ownedBait
 	// Spawn obj_item with item: bait.ref
 	var coords = [
-		[846, 663], [1027, 663], [1208, 663],
-		[846, 846], [1027, 846], [1208, 846]
-	];
+        [920, 721], [1101, 721], [1282, 721],
+        [920, 904], [1101, 904], [1282, 904]
+    ];
 	
 	var _count = is_array(equipment.ownedBaits) ? array_length(equipment.ownedBaits) : 0;
 	
@@ -128,8 +128,8 @@ function spawnCurrentItems(){
 	// spawn obj_item with item: equipment.currentBait.ref
 	// scale size to 192x192
 	var coords = [
-		[1567, 389],
-		[1567, 751]
+		[1595, 444],
+		[1595, 811]
 	];
 	
 	
