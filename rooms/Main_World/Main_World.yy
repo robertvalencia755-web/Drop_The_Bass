@@ -135,6 +135,10 @@
     {"name":"inst_56A6BC3B","path":"rooms/Main_World/Main_World.yy",},
     {"name":"inst_4631E9D8","path":"rooms/Main_World/Main_World.yy",},
     {"name":"inst_65174D39","path":"rooms/Main_World/Main_World.yy",},
+    {"name":"inst_642D74C2","path":"rooms/Main_World/Main_World.yy",},
+    {"name":"inst_BF35232","path":"rooms/Main_World/Main_World.yy",},
+    {"name":"inst_8FA2C35","path":"rooms/Main_World/Main_World.yy",},
+    {"name":"inst_2BE87737","path":"rooms/Main_World/Main_World.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -319,7 +323,21 @@
         {"$GMRInstance":"v4","%Name":"inst_4631E9D8","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4631E9D8","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"propertyId":{"name":"npc_sprite","path":"objects/obj_npc/obj_npc.yy",},"resource":{"name":"spr_sunburnt10","path":"sprites/spr_sunburnt10/spr_sunburnt10.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_sunburnt10",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":783.0,"y":913.0,},
-        {"$GMRInstance":"v4","%Name":"inst_65174D39","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_65174D39","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1728.0,"y":960.0,},
+        {"$GMRInstance":"v4","%Name":"inst_65174D39","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_65174D39","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"propertyId":{"name":"foundRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"global.recipe11",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1952.0,"y":768.0,},
+        {"$GMRInstance":"v4","%Name":"inst_642D74C2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_642D74C2","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"propertyId":{"name":"foundRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"global.recipe12",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":2272.0,"y":1216.0,},
+        {"$GMRInstance":"v4","%Name":"inst_BF35232","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_BF35232","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"propertyId":{"name":"foundRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"global.recipe10",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1792.0,"y":32.0,},
+        {"$GMRInstance":"v4","%Name":"inst_8FA2C35","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_8FA2C35","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"propertyId":{"name":"foundRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"global.recipe9",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":480.0,"y":832.0,},
+        {"$GMRInstance":"v4","%Name":"inst_2BE87737","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2BE87737","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"propertyId":{"name":"foundRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"global.recipe8",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":32.0,"y":1536.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"decor","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_690783F5","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_690783F5","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_sunburnt","path":"sprites/spr_sunburnt/spr_sunburnt.yy",},"x":1824.0,"y":960.0,},
