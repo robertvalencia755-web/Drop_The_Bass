@@ -80,6 +80,7 @@ currentFish = undefined;
 lastState = playerState;
 castSoundPlayed = false;
 reelSoundPlayed = false;
+prevRoomTutorial = true;
 
 //Equipment
 equipment = {
