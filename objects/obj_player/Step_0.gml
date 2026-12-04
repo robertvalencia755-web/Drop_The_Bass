@@ -28,14 +28,11 @@ switch (playerState){
 			var songList = currentFish.songs;
 			var song = songList[irandom(array_length(songList)-1)];
 			var mapDiff = currentFish.difficulty;
-			
-			//LOGIC FOR THE TUTORIAL REQUIREMENTS
-			if (room == Tutorial_World) obj_tutorial.fishCatchAdd();
 
 			playerState = PlayerState.Rhythm;
 			
 			//Activate the transition animation and upload necessary data to DataBus
-			obj_Data_Bus.playerUploadToBus(song, mapDiff, equipment.currentBait, inventory);
+			obj_Data_Bus.playerUploadToBus(song, mapDiff, equipment.currentBait, inventory, room);
 			instance_create_depth(x, y, -9999, obj_transition, { _room: Rhythm_Room});
 		}
 		
@@ -60,6 +57,8 @@ switch (playerState){
 				//Show fish on screen saying successful catch
 				instance_create_depth(x, y, -9999, obj_fishCatch, {fish: currentFish});
 				addInventory(currentFish, 1);
+				//TUTORIAL REQUIREMENT
+				if (room == Tutorial_World) obj_tutorial.fishCatchAdd();
 			} else {
 				//Show failure on screen
 				instance_create_depth(x, y, -9999, obj_fishCatch, {fish: undefined});
