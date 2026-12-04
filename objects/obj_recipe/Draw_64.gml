@@ -11,13 +11,25 @@ if (position_meeting(_mx, _my, id)) {
     var _startX = _mx - 32;
     var _startY = _my + 48;
 	show_debug_message(array_length(recipe));
+	
+	 draw_sprite_ext(
+				spr_recipeBackground,
+                0,
+                _startX + 64 + 16,
+                _startY + 64 + 16,
+                0.5,
+                0.5,
+                0,
+                c_white,
+                1
+            );
 
     for (var i = 0; i < array_length(recipe); i++) {
 
         var _col = i mod 3;
         var _row = floor(i / 3);
 		var _padding = 16;
-		var _slotSize = 32;
+		var _slotSize = 64;
 
 		var _drawX = _startX + (_col * (_slotSize + _padding));
 		var _drawY = _startY + (_row * (_slotSize + _padding));	

@@ -53,12 +53,15 @@ switch (songState) {
 
     case RhythmState.Fading:
         // 4. Fade to black then transition
-        fadeAlpha += _dt / fadeDuration;
+        /*fadeAlpha += _dt / fadeDuration;
         if (fadeAlpha >= 1.0) {
             fadeAlpha = 1.0;
             songState = RhythmState.Completed;
-            room_goto(Tutorial_World);
-        }
+		}
+		*/
+		songState = RhythmState.Completed;
+        instance_create_layer(x, y, layer, obj_transition, {_room: currentRoom});
+        
         break;
 
     case RhythmState.Completed:

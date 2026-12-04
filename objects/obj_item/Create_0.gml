@@ -2,6 +2,7 @@ display_set_gui_size(1920, 1080);
 
 function updateSprite(){
 	itemDefine();
+	updateName();
 	
 	if (isEquipped && sprite_index != -1 && sprite_get_width(sprite_index) > 0) {
 		image_xscale = 192 / sprite_get_width(sprite_index);
@@ -26,6 +27,17 @@ copy = false;
 num = undefined;
 offset = 81;
 original = noone;
+
+
+function updateName(){
+	//If its a fishing rod, put info of what fish it can catch
+	if (array_contains(global.RodEnumRefs, item)) {
+		var allowList = global.RodObjRefs[item - 12].fishAllowed;
+		for (var i = 0; i < array_length(allowList); i++){
+			name += "\n" + allowList[i].name;
+		}
+	}
+}
 
 function itemDefine(){
 	switch(item) {

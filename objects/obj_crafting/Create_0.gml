@@ -1,25 +1,28 @@
 table = [];
-
+showResult = {
+	result: false,
+	sprite: noone
+};
 crafted = false;
 
 function createCraftingTable(){
 	var coords = [
-		[809, 398], [990, 398], [1171, 398],
-		[809, 579], [990, 579], [1171, 579],
-		[809, 768], [990, 768], [1171, 768]
+		[900, 300], [1081, 300], [1262, 300],
+		[900, 483], [1081, 483], [1262, 483],
+		[900, 666], [1081, 666], [1262, 666]
 	];
 	for(var i = 0; i < 9; i++){
-		var _ins = instance_create_layer(coords[i][0],coords[i][1],layer,obj_slot, {depth: depth - 10})
+		var _ins = instance_create_layer(coords[i][0],coords[i][1],layer,obj_slot, {depth: depth + 10})
 		array_push(table, _ins)
 	}
 }
 
 function spawnRecipes(){
 	var coords = [
-		[1362,306],[1478,306],[1594,306],
-		[1362,422],[1478,422],[1594,422],
-		[1362,538],[1478,538],[1594,538],
-		[1362,654],[1478,654],[1594,654]
+		[1463,371],[1593,371],[1723,371],
+		[1463,503],[1593,503],[1723,503],
+		[1463,635],[1593,635],[1723,635],
+		[1463,767],[1593,767],[1723,767]
 	];
 	
 	var _equipment = obj_inventory.equipment;
