@@ -10,7 +10,7 @@ if ((mouse_check_button_pressed(mb_left) && position_meeting(_mx, _my, id)) || c
 		if (variable_instance_exists(id, "spawnedItems") && is_array(spawnedItems)) {
 			for (var i = 0; i < array_length(spawnedItems); i++) {
 				if (instance_exists(spawnedItems[i]) && spawnedItems[i].object_index == obj_item) {
-					if(spawnedItems[i].itemCategory == "ROD"){
+					if(spawnedItems[i].itemCategory != "FISH"){
 						instance_destroy(spawnedItems[i]);	
 						array_delete(spawnedItems, i, 1); 
 					}

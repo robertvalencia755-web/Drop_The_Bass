@@ -6,7 +6,7 @@ function setRecipeData(){
 		"Anchovy","None","Anchovy"
 		],
 		reward: global.fishingRod1,
-		recipeId: 0
+		rewardType: "ROD"
 	}
 
 	global.recipe2 = {
@@ -16,7 +16,7 @@ function setRecipeData(){
 		"None","None","None"
 		],
 		reward: global.fishingRod2,
-		recipeId: 1
+		rewardType: "ROD"
 	}
 
 
@@ -27,7 +27,7 @@ function setRecipeData(){
 		"Angelfish","Angelfish","Anchovy"
 		],
 		reward: global.fishingRod3,
-		recipeId: 2
+		rewardType: "ROD"
 	}
 
 	global.recipe4 = {
@@ -37,7 +37,7 @@ function setRecipeData(){
 		"Goldfish","Goldfish","Mackeral"
 		],
 		reward: global.fishingRod4,
-		recipeId: 3
+		rewardType: "ROD"
 	}
 
 
@@ -48,7 +48,7 @@ function setRecipeData(){
 		"Anchovy","Seahorse","Anchovy"
 		],
 		reward: global.fishingRod5,
-		recipeId: 4
+		rewardType: "ROD"
 	}
 
 
@@ -59,7 +59,7 @@ function setRecipeData(){
 		"Mackeral","Pufferfish","Seahorse"
 		],
 		reward: global.fishingRod6,
-		recipeId: 5
+		rewardType: "ROD"
 	}
 
 	global.recipes = [global.recipe1, global.recipe2, global.recipe3, global.recipe4, global.recipe5, global.recipe6]

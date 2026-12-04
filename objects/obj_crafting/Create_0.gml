@@ -13,7 +13,7 @@ function createCraftingTable(){
 		array_push(table, _ins)
 	}
 }
-
+/**
 function spawnRecipes(){
 	var coords = [
 		[1362,306],[1478,306],[1594,306],
@@ -33,5 +33,5 @@ function spawnRecipes(){
 		});
 	}
 }
-
+*/
 createCraftingTable();
