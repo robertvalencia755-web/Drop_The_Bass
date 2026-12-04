@@ -120,5 +120,7 @@ function dialogueResponses(){
 		case 63: newTextBox("It will help you, goodluck Chum.");
 		obj_player.addToEquipment("RECIPE", global.recipe6); break;
 
+		
+		case 64: if (instance_exists(obj_player)) obj_player.roomTransfer(Main_World); break;
 	}
 }

@@ -25,7 +25,7 @@ if (keyboard_check_pressed(vk_space)){
 		if(instance_exists(obj_dialogueQueued)){
 			with(obj_dialogueQueued) ticket--
 		}
-		else{
+		else if (!instance_exists(obj_transition)){
 			with(obj_player) changeState(lastState)
 		}
 	}
