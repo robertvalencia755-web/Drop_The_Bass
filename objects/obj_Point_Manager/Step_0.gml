@@ -57,7 +57,7 @@ switch (songState) {
         if (fadeAlpha >= 1.0) {
             fadeAlpha = 1.0;
             songState = RhythmState.Completed;
-            room_goto(Main_World);
+            room_goto(Tutorial_World);
         }
         break;
 

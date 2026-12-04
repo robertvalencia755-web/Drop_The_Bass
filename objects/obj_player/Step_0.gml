@@ -14,6 +14,7 @@ switch (playerState){
 	case PlayerState.Fishing:
 		castSoundPlayed = false;
 		audio_stop_sound(snd_cast);
+		audio_play_sound(snd_reelout, 0, false);
 		//check for fishing key
 		checkFishing(fishingKey);
 	

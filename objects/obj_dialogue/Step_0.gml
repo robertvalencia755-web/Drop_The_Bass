@@ -38,15 +38,16 @@ if (keyboard_check_pressed(vk_space)){
 
 if (textSpeed != 0 && textProgress < string_length(text))
 {
-	if(!audio_is_playing(snd_dialog))
+	if(!audio_is_playing(_snd))
 	{
-		audio_play_sound(snd_dialog, 0, false);
+		_snd = choose(snd_dialog1, snd_dialog2, snd_dialog3);
+		audio_play_sound(_snd, 0 , false);
 	}
 } 
 else
 {
-	if (audio_is_playing(snd_dialog))
+	if (audio_is_playing(_snd))
 	{
-		audio_stop_sound(snd_dialog);
+		audio_stop_sound(_snd);
 	}
 }
