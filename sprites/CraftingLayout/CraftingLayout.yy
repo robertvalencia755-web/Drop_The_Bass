@@ -3,7 +3,7 @@
   "%Name":"CraftingLayout",
   "bboxMode":0,
   "bbox_bottom":1039,
-  "bbox_left":60,
+  "bbox_left":695,
   "bbox_right":1860,
   "bbox_top":40,
   "collisionKind":1,

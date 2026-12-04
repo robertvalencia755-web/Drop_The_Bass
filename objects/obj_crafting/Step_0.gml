@@ -24,8 +24,8 @@ if (mouse_check_button_pressed(mb_left) && position_meeting(_mx, _my, id)){
 		crafted = array_equals(_tableNames, global.recipes[i].recipe) && array_contains(obj_inventory.equipment.ownedRecipes, global.recipes[i]);
 		if(crafted){
 			show_debug_message("Equals?");
-			notDouble = obj_inventory.addToEquipment("ROD", global.recipes[i].reward);
-			if(notDouble){
+			var _notDouble = obj_inventory.addToEquipment("ROD", global.recipes[i].reward);
+			if(_notDouble){
 				for(var j = 0; j < array_length(global.recipes[i].recipe); j++){
 					if(global.recipes[i].recipe[j] != "None"){
 							obj_inventory.inventory[$ string_lower(global.recipes[i].recipe[j])] -= 1;
