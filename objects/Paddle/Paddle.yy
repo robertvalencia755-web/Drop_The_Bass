@@ -33,6 +33,9 @@
     "name":"Catcher",
     "path":"sprites/Catcher/Catcher.yy",
   },
-  "spriteMaskId":null,
+  "spriteMaskId":{
+    "name":"Catcher_HitBox",
+    "path":"sprites/Catcher_HitBox/Catcher_HitBox.yy",
+  },
   "visible":true,
 }

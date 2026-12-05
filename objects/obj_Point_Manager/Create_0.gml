@@ -26,6 +26,24 @@ function calculateGoal(){
 	}
 }
 
+function calculatePointFraction(_point, _goal){
+	var _fraction = _point / _goal;
+	
+	if (_fraction < (1/5)){
+		return 0;
+	} else if (_fraction < (2/5)){
+		return 1;
+	} else if (_fraction < (3/5)){
+		return 2;
+	} else if (_fraction < (4/5)){
+		return 3;
+	} else if (_fraction < (5/5)){
+		return 4;
+	} else{
+		return 5;
+	}
+}
+
 
 function setTestInfo(){
 	goal = 100;
@@ -88,6 +106,7 @@ function calcSpawn(){
 	
 	return [_x, _y];
 }
+
 
 
 
