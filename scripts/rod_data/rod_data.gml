@@ -6,7 +6,7 @@ global.fishingRod1 = {
 	ref: Item.TwigRod,
 	fishAllowed: [global.anchovy, global.goldfish],
 	fishDifficulty: [Difficulty.Easy, Difficulty.Easy],
-	sprite: spr_twigRod,
+	sprite: spr_twigRod
 }
 
 global.fishingRod2 = {
@@ -14,7 +14,7 @@ global.fishingRod2 = {
 	ref: Item.CoralCaster,
 	fishAllowed: [global.anchovy, global.goldfish, global.guppy, global.mackeral],
 	fishDifficulty: [Difficulty.Medium, Difficulty.Medium, Difficulty.Easy, Difficulty.Easy],
-	sprite: spr_coralCaster,
+	sprite: spr_coralCaster
 }
 
 global.fishingRod3 = {
@@ -22,7 +22,7 @@ global.fishingRod3 = {
 	ref: Item.TheHooker,
 	fishAllowed: [global.anchovy, global.goldfish, global.guppy, global.mackeral, global.catfish, global.angelfish],
 	fishDifficulty: [Difficulty.Medium, Difficulty.Hard, Difficulty.Hard, Difficulty.Hard, Difficulty.Medium, Difficulty.Medium],
-	sprite: spr_theHooker,
+	sprite: spr_theHooker
 }
 
 global.fishingRod4 = {
@@ -30,6 +30,7 @@ global.fishingRod4 = {
 	ref: Item.TroutWhisperer,
 	fishAllowed: [global.anchovy, global.goldfish, global.guppy, global.mackeral, global.catfish, global.angelfish, global.pufferfish, global.seahorse, global.snapper],
 	fishDifficulty: [Difficulty.Hard, Difficulty.Medium, Difficulty.Medium, Difficulty.Medium, Difficulty.Easy, Difficulty.Easy, Difficulty.Hard, Difficulty.Hard, Difficulty.Easy],
+	sprite: spr_troutWhisperer
 }
 
 global.fishingRod5 = {
@@ -37,7 +38,7 @@ global.fishingRod5 = {
 	ref: Item.BigBertha,
 	fishAllowed: [global.anchovy, global.goldfish, global.guppy, global.mackeral, global.catfish, global.angelfish, global.pufferfish, global.seahorse, global.snapper, global.whale, global.swordfish],
 	fishDifficulty: [Difficulty.Hard, Difficulty.Hard, Difficulty.Easy, Difficulty.Medium, Difficulty.Hard, Difficulty.Hard, Difficulty.Easy, Difficulty.Easy, Difficulty.Hard, Difficulty.Hard, Difficulty.Hard],
-	sprite: spr_bigBertha,
+	sprite: spr_bigBertha
 }
 
 global.fishingRod6 = {
@@ -45,7 +46,7 @@ global.fishingRod6 = {
 	ref: Item.HolyRod,
 	fishAllowed: [global.anchovy, global.goldfish, global.guppy, global.mackeral, global.catfish, global.angelfish, global.pufferfish, global.seahorse, global.snapper, global.whale, global.swordfish, global.blobfish],
 	fishDifficulty: [Difficulty.Medium, Difficulty.Medium, Difficulty.Medium, Difficulty.Medium, Difficulty.Medium, Difficulty.Medium, Difficulty.Medium, Difficulty.Medium, Difficulty.Medium, Difficulty.Medium, Difficulty.Medium, Difficulty.Hard],
-	sprite: spr_holyRod,
+	sprite: spr_holyRod
 }
 
 function updateFishRodData(currentRod){
