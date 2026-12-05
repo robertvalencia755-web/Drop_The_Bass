@@ -198,6 +198,7 @@
     {"id":{"name":"spr_microplasticBait","path":"sprites/spr_microplasticBait/spr_microplasticBait.yy",},},
     {"id":{"name":"spr_missWord","path":"sprites/spr_missWord/spr_missWord.yy",},},
     {"id":{"name":"spr_nemoBait","path":"sprites/spr_nemoBait/spr_nemoBait.yy",},},
+    {"id":{"name":"spr_newMainMenu","path":"sprites/spr_newMainMenu/spr_newMainMenu.yy",},},
     {"id":{"name":"spr_next","path":"sprites/spr_next/spr_next.yy",},},
     {"id":{"name":"spr_npc","path":"sprites/spr_npc/spr_npc.yy",},},
     {"id":{"name":"spr_placeholder","path":"sprites/spr_placeholder/spr_placeholder.yy",},},
