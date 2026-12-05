@@ -3,5 +3,10 @@ if (room == Main_World) {
 	if (prevRoomTutorial) {
 		changeState(PlayerState.Explore);
 		prevRoomTutorial = false;
+	} 
+	if (prevRoomEnd) {
+		changeState(PlayerState.Explore);
+		prevRoomEnd = false;
+		
 	}
 }

@@ -90,6 +90,7 @@ lastState = playerState;
 castSoundPlayed = false;
 reelSoundPlayed = false;
 prevRoomTutorial = false;
+prevRoomEnd = false;
 gameComplete = false;
 
 //Equipment
