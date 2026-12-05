@@ -87,7 +87,7 @@ function dialogueResponses(){
 		case 47: newTextBox("It was all yellow."); break;
 
 		//spr_sunburnt3 Zen Benji
-		case 48: newTextBox("Im coolin brah."); break;
+		case 48: newTextBox("Im coolin brah. \n There should be recipes under logs by the way. \n Interact with them."); break;
 
 		//spr_sunburnt4 Real Crab
 		case 49: newTextBox("shkakakaka shakkaak shakak \n shakaka shkaakaka"); break;
@@ -126,7 +126,7 @@ function dialogueResponses(){
 				newTextBox("You will need to give me the whale. Fair trade no?",
 				["61:I have the fish. Easy.","62:what"]);break;
 		case 61: recipeQuest(global.whale,1,global.recipe6);break;
-		case 62: newTextBox("Should be easy for someone with your potential.");
+		case 62: newTextBox("Should be easy for someone with your potential."); break;
 
 		
 		case 64: if (instance_exists(obj_player)) obj_player.roomTransfer(Main_World); break;

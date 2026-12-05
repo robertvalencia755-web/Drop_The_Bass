@@ -5,12 +5,8 @@ var _my = device_mouse_y_to_gui(0);
 
 // Check if mouse is hovering over recipe
 if (position_meeting(_mx, _my, id)) {
-
-    show_debug_message("HOVERING!");
-
     var _startX = _mx - 32;
     var _startY = _my + 48;
-	show_debug_message(array_length(recipe));
 	
 	 draw_sprite_ext(
 				spr_recipeBackground,
@@ -33,8 +29,6 @@ if (position_meeting(_mx, _my, id)) {
 
 		var _drawX = _startX + (_col * (_slotSize + _padding));
 		var _drawY = _startY + (_row * (_slotSize + _padding));	
-
-        show_debug_message("Sprite ID: " + string(recipe[i]));
 
         if (sprite_exists(recipe[i])) {
 
