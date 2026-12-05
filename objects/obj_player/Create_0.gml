@@ -62,6 +62,14 @@ function changeRodOffset(){
 		if (direction == 0 or direction == 90) {rodOffsetX = 10;}	
 }
 
+function gameCompletedSequence(){
+	gameComplete = true;
+	x = 1248;
+	y = 1728 + 260;
+	//spawn whale sprite into world
+	alarm[0] = game_get_speed(gamespeed_fps) * 4;
+
+}
 
 //Movement variables
 xSpeed = 0;
@@ -82,6 +90,7 @@ lastState = playerState;
 castSoundPlayed = false;
 reelSoundPlayed = false;
 prevRoomTutorial = false;
+gameComplete = false;
 
 //Equipment
 equipment = {

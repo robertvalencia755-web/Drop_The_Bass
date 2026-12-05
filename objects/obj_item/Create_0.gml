@@ -32,9 +32,24 @@ original = noone;
 function updateName(){
 	//If its a fishing rod, put info of what fish it can catch
 	if (array_contains(global.RodEnumRefs, item)) {
-		var allowList = global.RodObjRefs[item - 12].fishAllowed;
+		var _rod = global.RodObjRefs[item - 12]
+		var allowList = _rod.fishAllowed;
+		var diffList = _rod.fishDifficulty;
+		var diffWord;
 		for (var i = 0; i < array_length(allowList); i++){
-			name += "\n" + allowList[i].name;
+			
+			//Determine difficulty to string
+			switch (diffList[i]){
+				case Difficulty.Easy:
+					diffWord = "Easy"; break;
+				case Difficulty.Medium: 
+					diffWord = "Medium"; break;
+				case Difficulty.Hard:
+					diffWord = "Hard"; break;
+			}
+			
+			
+			name += "\n" + allowList[i].name + " - " + diffWord;
 		}
 	}
 }

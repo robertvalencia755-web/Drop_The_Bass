@@ -64,6 +64,9 @@ switch (playerState){
 				addInventory(currentFish, 1);
 				//TUTORIAL REQUIREMENT
 				if (room == Tutorial_World) obj_tutorial.fishCatchAdd();
+				if (currentFish == global.whale){
+					gameCompletedSequence();
+				}
 			} else {
 				//Show failure on screen
 				instance_create_depth(x, y, -9999, obj_fishCatch, {fish: undefined});
