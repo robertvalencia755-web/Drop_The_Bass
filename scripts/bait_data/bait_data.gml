@@ -5,14 +5,14 @@ global.fishingBait1 = {
 	name: "Leaf Bait",
 	ref: Item.LeafBait,
 	sprite: spr_leafBait,
-	catchMultiplier: 8.0
+	catchMultiplier: 0.8
 }
 
 global.fishingBait2 = {
 	name: "Nemo Bait",
 	ref: Item.NemoBait,
 	sprite: spr_nemoBait,
-	catchMultiplier: 6.5
+	catchMultiplier: 0.65
 }
 
 global.fishingBait3 = {
@@ -26,7 +26,7 @@ global.fishingBait4 = {
 	name: "Worm Bait",
 	ref: Item.WormBait,
 	sprite: spr_wormBait,
-	catchMultiplier: 4.5
+	catchMultiplier: 0.45
 }
 
 global.fishingBait5 = {
