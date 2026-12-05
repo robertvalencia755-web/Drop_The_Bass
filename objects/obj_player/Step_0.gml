@@ -3,6 +3,10 @@ switch (playerState){
 	case PlayerState.Explore:
 		reelSoundPlayed = false;
 		
+		if(window_get_cursor() == cr_none){
+			window_set_cursor(cr_default);
+		}
+		
 		//Player movement logic
 		EightMovementControls(ord("D"), ord("A"), ord("W"), ord("S"));
 		EightMovement(spr_playerRight, spr_playerUp, spr_playerLeft, spr_playerDown);
@@ -34,6 +38,7 @@ switch (playerState){
 			//Activate the transition animation and upload necessary data to DataBus
 			obj_Data_Bus.playerUploadToBus(song, mapDiff, equipment.currentBait, inventory, room);
 			instance_create_depth(x, y, -9999, obj_transition, { _room: Rhythm_Room});
+			window_set_cursor(cr_none);
 		}
 		
 		break;
