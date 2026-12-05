@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_craft",
-    "path":"sprites/spr_craft/spr_craft.yy",
+    "name":"spr_Continue",
+    "path":"sprites/spr_Continue/spr_Continue.yy",
   },
   "spriteMaskId":null,
   "visible":true,

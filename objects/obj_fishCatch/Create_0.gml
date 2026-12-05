@@ -11,8 +11,8 @@ image_alpha = 1.0;
 
 if (fish != undefined){
 	sprite_index = fish.sprite;
-	image_xscale = 2;
-	image_yscale = 2;
+	image_xscale = 1;
+	image_yscale = 1;
 } else {
-	sprite_index = spr_failure;
+	sprite_index = spr_failureWord;
 }
