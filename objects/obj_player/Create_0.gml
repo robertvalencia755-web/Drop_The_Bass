@@ -64,8 +64,6 @@ function changeRodOffset(){
 
 function gameCompletedSequence(){
 	gameComplete = true;
-	x = 1248;
-	y = 1728 + 260;
 	//spawn whale sprite into world
 	alarm[0] = game_get_speed(gamespeed_fps) * 4;
 
