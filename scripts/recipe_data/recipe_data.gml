@@ -32,7 +32,7 @@ function setRecipeData(){
 
 	global.recipe4 = {
 		recipe: [
-		"Anglefish","Catfish","None",
+		"Angelfish","Catfish","None",
 		"Guppy","None","Mackeral",
 		"None","Goldfish","None"
 		],
@@ -44,7 +44,7 @@ function setRecipeData(){
 	global.recipe5 = {
 		recipe: [
 		"Anchovy","Goldfish","Guppy",
-		"Mackeral","Catfish","Anglefish",
+		"Mackeral","Catfish","Angelfish",
 		"Pufferfish","Seahorse","Snapper"
 		],
 		reward: global.fishingRod5,

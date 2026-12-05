@@ -37,11 +37,9 @@ function spawnRecipes(){
 		for(var k = 0; k < array_length(_recipe); k++){
 			if(_recipe[k] == "None"){
 				array_push(_recipeSprites, spr_slot);
-				show_debug_message("triggered");
 			}else{
 				for(var j = 0; j < array_length(global.fishRefs); j++){
 					if(global.fishRefs[j].name == _recipe[k]){
-						show_debug_message("triggered2");
 						array_push(_recipeSprites, global.fishRefs[j].sprite);
 					}
 				}
@@ -52,7 +50,6 @@ function spawnRecipes(){
 			recipe: _recipeSprites,
 			depth: depth - 10
 		});
-		show_debug_message("Instance recipe length: " + string(array_length(_inst.recipe)));
 	}
 }
 

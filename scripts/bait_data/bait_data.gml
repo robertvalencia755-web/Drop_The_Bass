@@ -25,6 +25,7 @@ global.fishingBait3 = {
 global.fishingBait4 = {
 	name: "Worm Bait",
 	ref: Item.WormBait,
+	sprite: spr_wormBait,
 	catchMultiplier: 4.5
 }
 
