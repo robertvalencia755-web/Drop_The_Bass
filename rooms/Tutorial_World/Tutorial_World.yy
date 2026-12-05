@@ -27,6 +27,7 @@
     {"name":"inst_2A521637","path":"rooms/Tutorial_World/Tutorial_World.yy",},
     {"name":"inst_37417322","path":"rooms/Tutorial_World/Tutorial_World.yy",},
     {"name":"inst_1B04AF5B","path":"rooms/Tutorial_World/Tutorial_World.yy",},
+    {"name":"inst_2EF7225D","path":"rooms/Tutorial_World/Tutorial_World.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -61,6 +62,7 @@
         {"$GMRInstance":"v4","%Name":"inst_44C176D1_1","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_44C176D1_1","objectId":{"name":"obj_game","path":"objects/obj_game/obj_game.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":960.0,"y":800.0,},
         {"$GMRInstance":"v4","%Name":"inst_37417322","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_37417322","objectId":{"name":"obj_backgroundMusic","path":"objects/obj_backgroundMusic/obj_backgroundMusic.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1347.0,"y":786.0,},
         {"$GMRInstance":"v4","%Name":"inst_1B04AF5B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1B04AF5B","objectId":{"name":"obj_hut","path":"objects/obj_hut/obj_hut.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":2.0,"scaleY":2.0,"x":1056.0,"y":712.0,},
+        {"$GMRInstance":"v4","%Name":"inst_2EF7225D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2EF7225D","objectId":{"name":"obj_whale","path":"objects/obj_whale/obj_whale.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1088.0,"y":928.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"CollisionsTileLayer","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"CollisionsTileLayer","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":57,"SerialiseWidth":75,"TileCompressedData":[
           -1529,0,1,10,-14,12,1,9,-59,0,1,13,-14,0,1,13,-59,0,1,13,-14,0,1,13,-55,0,1,10,-3,12,1,8,-14,0,1,13,

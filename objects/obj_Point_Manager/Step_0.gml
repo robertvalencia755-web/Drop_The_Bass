@@ -34,11 +34,8 @@ switch (songState) {
 			finishGame(_success);
 		} else if (autoStop){
 			var _success = (points >= goal);
-			var _failure = (points < 0);
 			if (_success){
 				finishGame(_success);
-			} else if (_failure){
-				finishGame(!_failure);
 			}
 		}
         break;

@@ -130,5 +130,25 @@ function dialogueResponses(){
 
 		
 		case 64: if (instance_exists(obj_player)) obj_player.roomTransfer(Main_World); break;
+		
+		
+		
+		
+		//WHALE FINAL DIALOGUE
+		//newTextBox("Hello little one, who are you?", ["65: I am Chum! help me go home"]);
+		case 65: newTextBox("Hello Chum, Im afraid thats not something I can do for you, \n but something you must do for yourself", ["66: What do you mean? Whats going on?"]) break;
+		
+		case 66: newTextBox("Chum, do you know not of what has occured to the world?");
+				 newTextBox("There was a massive solar flare that struck the world");
+				 newTextBox("It decimated everywhere but a few cities", ["67: W-what..."]);
+				 
+		case 67: newTextBox("Im sorry Chum, everything you've known has changed", ["68: I-I remember something \n Neon... and darkness..."]);
+				 
+		case 68: newTextBox("Neon? you likely are remembering Tetra City", ["69: Tetra City... maybe I'll find something there. \n How do I get there?"]);
+		
+		case 69: newTextBox("Head north-east of here, and youll reach a ramp that heads deep under the sea.", ["70: Thank you very much Whale, I couldnt thank you enough!"]);
+		
+		case 70: newTextBox("No problem little one, good luck with your journey, Ill be around!");
+				 instance_destroy(obj_whale);
 	}
 }
