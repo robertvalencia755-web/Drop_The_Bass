@@ -186,16 +186,16 @@ function spawnCurrentItems(){
 // (1803, 983) QUITBUTTON
 function spawnButtons(){
 	var coords = [
-		[1654, 983],
-		[1803, 983],
-		[1803, 97],
-		[136, 981]
+		[1580, 150],
+		[1760, 993],
+		[1783, 150],
+		[1680, 150]
 	];
 	
-	var _switchInst = instance_create_layer(coords[0][0], coords[0][1], layer, obj_autoStopSwitch, {depth: depth - 10});
-	var _quitInst = instance_create_layer(coords[1][0], coords[1][1], layer, obj_quit_button, {depth: depth - 10});
-	var _closeInst = instance_create_layer(coords[2][0], coords[2][1], layer, obj_closeButton, {depth: depth - 10});
-	var _nextInst = instance_create_layer(coords[3][0], coords[3][1], layer, obj_next, {depth: depth - 10});
+	var _switchInst = instance_create_layer(coords[0][0], coords[0][1], layer, obj_autoStopSwitch, {depth: depth - 10, image_xscale: 0.5, image_yscale: 0.5});
+	var _quitInst = instance_create_layer(coords[1][0], coords[1][1], layer, obj_quit_button, {depth: depth - 10, image_xscale: 0.3, image_yscale: 0.3});
+	var _closeInst = instance_create_layer(coords[2][0], coords[2][1], layer, obj_closeButton, {depth: depth - 10, image_xscale: 0.5, image_yscale: 0.5});
+	var _nextInst = instance_create_layer(coords[3][0], coords[3][1], layer, obj_next, {depth: depth - 10, image_xscale: 0.5, image_yscale: 0.5});
 	
 	array_push(spawnedItems, _switchInst);
 	array_push(spawnedItems, _quitInst);

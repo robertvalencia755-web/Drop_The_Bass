@@ -53,3 +53,8 @@ for(var i = 0; i < array_length(_ownedRecipes); i++){
     }
 }
 
+if (position_meeting(_mx, _my, id)){
+	image_alpha = 0.7;
+} else{
+	image_alpha = 1;
+}

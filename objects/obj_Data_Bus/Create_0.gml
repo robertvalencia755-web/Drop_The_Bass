@@ -73,6 +73,8 @@ function pause(){
 	if (room == Rhythm_Room) {
 		instance_create_layer(room_width / 2, room_height / 2, "Instances", obj_rhythmPauseMenu);
 	}else {
+		//CONTINUE WORLD MUSIC IN MAIN
+		//audio_resume_sound();
 		instance_create_layer(room_width / 2, room_height / 2, "Instances", obj_inventory);
 	}
 }
