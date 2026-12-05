@@ -838,7 +838,7 @@ global.song10 = {
 	songName: "Whale Song",
 	songRef: DTB_track10,
 	duration: 147.69,
-	noteSpeed: [ 4, 8, 12 ],
+	noteSpeed: [ 4, 8, 14 ],
 	
 	maps: [
 		[ // EASY MAP
