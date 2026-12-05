@@ -89,7 +89,6 @@
     {"name":"inst_4654DE3B","path":"rooms/Main_World/Main_World.yy",},
     {"name":"inst_6C9E9375","path":"rooms/Main_World/Main_World.yy",},
     {"name":"inst_7E305830","path":"rooms/Main_World/Main_World.yy",},
-    {"name":"inst_7E77812C","path":"rooms/Main_World/Main_World.yy",},
     {"name":"inst_2E0AE08C","path":"rooms/Main_World/Main_World.yy",},
     {"name":"inst_2CF04545","path":"rooms/Main_World/Main_World.yy",},
     {"name":"inst_3D6B2A43","path":"rooms/Main_World/Main_World.yy",},
@@ -373,7 +372,6 @@
         {"$GMRInstance":"v4","%Name":"inst_38D30FC7","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_38D30FC7","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_npc","path":"objects/obj_npc/obj_npc.yy",},"propertyId":{"name":"text","path":"objects/obj_npc/obj_npc.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"[\"Go fish!\"]",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1391.0,"y":800.0,},
-        {"$GMRInstance":"v4","%Name":"inst_7E77812C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7E77812C","objectId":{"name":"obj_Data_Bus","path":"objects/obj_Data_Bus/obj_Data_Bus.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":992.0,"y":800.0,},
         {"$GMRInstance":"v4","%Name":"inst_65174D39","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_65174D39","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_findRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"propertyId":{"name":"foundRecipe","path":"objects/obj_findRecipe/obj_findRecipe.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"global.recipe11",},
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1952.0,"y":768.0,},

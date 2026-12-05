@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Fish_Point",
-    "path":"sprites/Fish_Point/Fish_Point.yy",
+    "name":"Fish_Point2",
+    "path":"sprites/Fish_Point2/Fish_Point2.yy",
   },
   "spriteMaskId":null,
   "visible":true,
