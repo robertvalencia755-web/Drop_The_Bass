@@ -38,7 +38,7 @@ switch (playerState){
 			//Activate the transition animation and upload necessary data to DataBus
 			obj_Data_Bus.playerUploadToBus(song, mapDiff, equipment.currentBait, inventory, room);
 			instance_create_depth(x, y, -9999, obj_transition, { _room: Rhythm_Room});
-			window_set_cursor(cr_none);
+			//window_set_cursor(cr_none);
 		}
 		
 		break;
