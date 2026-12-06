@@ -1,1 +1,1 @@
-audio_play_sound(DTB_menu, 0, true);
+audio_play_sound(DTB_end, 0, true);

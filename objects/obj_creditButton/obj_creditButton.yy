@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_MenuCredits",
-    "path":"sprites/spr_MenuCredits/spr_MenuCredits.yy",
+    "name":"spr_creditButtonColor",
+    "path":"sprites/spr_creditButtonColor/spr_creditButtonColor.yy",
   },
   "spriteMaskId":null,
   "visible":true,

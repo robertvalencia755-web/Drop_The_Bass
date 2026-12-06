@@ -1,1 +1,1 @@
-audio_stop_sound(DTB_menu);
+audio_stop_sound(DTB_end);

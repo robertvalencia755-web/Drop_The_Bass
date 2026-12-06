@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_Credits",
-    "path":"sprites/spr_Credits/spr_Credits.yy",
+    "name":"spr_creditColor",
+    "path":"sprites/spr_creditColor/spr_creditColor.yy",
   },
   "spriteMaskId":null,
   "visible":false,

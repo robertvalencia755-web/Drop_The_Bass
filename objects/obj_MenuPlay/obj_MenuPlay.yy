@@ -36,8 +36,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_MenuPlay",
-    "path":"sprites/spr_MenuPlay/spr_MenuPlay.yy",
+    "name":"spr_playButtonColor",
+    "path":"sprites/spr_playButtonColor/spr_playButtonColor.yy",
   },
   "spriteMaskId":null,
   "visible":true,
