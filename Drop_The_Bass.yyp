@@ -262,13 +262,13 @@
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
-    {"roomId":{"name":"End_Room","path":"rooms/End_Room/End_Room.yy",},},
     {"roomId":{"name":"Main_Menu","path":"rooms/Main_Menu/Main_Menu.yy",},},
     {"roomId":{"name":"Tutorial_World","path":"rooms/Tutorial_World/Tutorial_World.yy",},},
     {"roomId":{"name":"Main_World","path":"rooms/Main_World/Main_World.yy",},},
     {"roomId":{"name":"testingRoom","path":"rooms/testingRoom/testingRoom.yy",},},
     {"roomId":{"name":"Rhythm_Room","path":"rooms/Rhythm_Room/Rhythm_Room.yy",},},
     {"roomId":{"name":"Shop_room","path":"rooms/Shop_room/Shop_room.yy",},},
+    {"roomId":{"name":"End_Room","path":"rooms/End_Room/End_Room.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[
